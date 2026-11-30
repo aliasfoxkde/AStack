@@ -18,3 +18,4 @@
 - **Contribute**
   - [[Contributing|Contributing]]
   - [[Repository and Security|Repository-and-Security]]
+  - [[Wiki source and publishing|README]]
