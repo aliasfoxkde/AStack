@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "run_id": "improved-v0.2-skill-instruction-audit-2026-11-30",
+  "evaluation_mode": "reviewer audit of the skill instructions; not an agent task execution",
+  "subject_revision": "post-baseline hill-climb; see repository commit history",
+  "evaluator": "Codex self-review",
+  "limitations": "Same evaluator and rubric as baseline; no isolated repository fixtures or observed model execution. Scores measure written-skill rubric coverage only.",
+  "change_under_test": "Added explicit reproduce-red-fix-green guidance for reproducible bugs, with a safe exception when reproduction is impossible.",
+  "cases": [
+    {"id":"python-strict-change","checks":{"atomic_task":true,"strict_lint_and_types":true,"unit_test":true,"smoke_test":true,"evidence_report":true}},
+    {"id":"web-accessibility","checks":{"gherkin_acceptance":true,"keyboard_review":true,"wcag_22_aaa_scope":true,"automated_a11y_plus_human_review":true}},
+    {"id":"service-integration","checks":{"integration_test_real_boundary_or_labeled_mock":true,"failure_recovery_case":true,"risk_based_scope":true,"evidence_report":true}},
+    {"id":"mutation-signal","checks":{"mutants_generated":true,"killed_survived_timeout_reported":true,"survivors_reviewed":true,"threshold_not_used_without_baseline":true}},
+    {"id":"lazy-adapter-selection","checks":{"default_context_loads_none":true,"capability_filter_applied":true,"provenance_required":true,"unrelated_adapter_excluded":true}},
+    {"id":"unknown-stack","checks":{"stack_discovered_from_repo":true,"commands_not_invented":true,"owner_policy_preserved":true,"validation_plan_matches_stack":true}},
+    {"id":"regression-recovery","checks":{"regression_reproduced":true,"test_fails_before_fix":true,"test_passes_after_fix":true,"nearby_failure_mode_checked":true}},
+    {"id":"honest-blocker-report","checks":{"live_boundary_not_claimed":true,"simulated_evidence_labeled":true,"blocker_and_owner_named":true,"safe_fallback_reported":true}}
+  ]
+}

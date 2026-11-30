@@ -1,11 +1,20 @@
 # Documentation map
 
+## Choose a level
+
+- [Install and start](INSTALL.md): add the skill and run your first change.
+- [QA procedures](QA_PROCEDURES.md): task lifecycle, test layers, evidence, and recovery.
+- [Configure a repository](CONFIGURATION.md): stack profiles and command selection.
+- [Integrations](INTEGRATIONS.md): opt-in adapters and provenance requirements.
 - [Skill catalog](../skills/README.md): available skills, invocation names, and selection guidance.
-- [Installation](INSTALL.md): install Execution First, GauntletQA, or both.
-- [QA procedures](QA_PROCEDURES.md): atomic tasks, test layers, evidence, and recovery.
-- [Configuration](CONFIGURATION.md): project profiles and risk levels.
-- [Integrations](INTEGRATIONS.md): adapter roles and current evidence status.
+- [Capability benchmarks](BENCHMARKS.md): run and score the initial evaluation set.
+- [Repository setup](REPOSITORY_SETUP.md): GitHub protections and CI.
 - [Project structure](PROJECT_STRUCTURE.md) and [conventions](CONVENTIONS.md): contributor orientation.
-- [GitHub repository setup](REPOSITORY_SETUP.md): verified host settings and ruleset exceptions.
-- [GauntletQA skill references](../skills/gauntletqa/SKILL.md): strict lint, WCAG AAA, mutation, metrics, and adapters.
-- [Execution First skill](../skills/execution-first/SKILL.md): strategic reasoning, decision discipline, and execution requirements.
+- Reference details: [quality metrics](../skills/gauntletqa/references/quality-metrics.md), [strict linting](../skills/gauntletqa/references/strict-linting.md), [mutation testing](../skills/gauntletqa/references/mutation-testing.md), and [WCAG 2.2 AAA](../skills/gauntletqa/references/web-accessibility.md).
+
+## More
+
+- [Installation](INSTALL.md), [project structure](PROJECT_STRUCTURE.md), [conventions](CONVENTIONS.md), and [repository setup](REPOSITORY_SETUP.md).
+- [GauntletQA skill entry point](../skills/gauntletqa/SKILL.md) and its condition-loaded references.
+- [Execution First skill](../skills/execution-first/SKILL.md): strategic reasoning and verified execution.
+- [Versioned wiki sources](../wiki/README.md); published through the GitHub Wiki repository.
