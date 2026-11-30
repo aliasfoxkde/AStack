@@ -10,6 +10,7 @@ GauntletQA is a portable agent skill with optional CI and service adapters. It d
 - [QA procedures](docs/QA_PROCEDURES.md)
 - [Project configuration](docs/CONFIGURATION.md)
 - [Integration model](docs/INTEGRATIONS.md)
+- [GitHub setup and protections](docs/REPOSITORY_SETUP.md)
 - [Quality metrics](skills/gauntletqa/references/quality-metrics.md)
 - [WCAG 2.2 AAA workflow](skills/gauntletqa/references/web-accessibility.md)
 
