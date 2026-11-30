@@ -6,12 +6,22 @@ import argparse
 import json
 import re
 import tomllib
+from datetime import date
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "integrations" / "registry.toml"
-PINNED_REVISION = re.compile(r"^(?:[0-9a-f]{40}|v\d+\.\d+\.\d+)$")
+PINNED_REVISION = re.compile(r"^[0-9a-f]{40}$")
+
+
+def valid_review_date(value: object) -> bool:
+    if not isinstance(value, str):
+        return False
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
 
 
 def load_registry(path: Path = REGISTRY) -> dict[str, Any]:
@@ -34,7 +44,14 @@ def resolve_adapters(
             continue
         third_party = bool(adapter.get("third_party", False))
         revision = str(adapter.get("revision", ""))
-        revision_pinned = not third_party or bool(PINNED_REVISION.fullmatch(revision))
+        provenance_complete = (
+            bool(PINNED_REVISION.fullmatch(revision))
+            and valid_review_date(adapter.get("review_date"))
+            and isinstance(adapter.get("local_deviations"), str)
+            and bool(adapter.get("local_deviations"))
+            and isinstance(adapter.get("required_tools"), list)
+        )
+        provenance_complete = not third_party or provenance_complete
         has_reference = bool(adapter.get("reference"))
         selected.append(
             {
@@ -43,8 +60,8 @@ def resolve_adapters(
                 "source": adapter.get("source", ""),
                 "revision": revision,
                 "reference": adapter.get("reference", ""),
-                "loadable": revision_pinned and has_reference,
-                "review_required": third_party and not revision_pinned,
+                "loadable": provenance_complete and has_reference,
+                "review_required": third_party and not provenance_complete,
                 "permissions": adapter.get("permissions", ""),
                 "fallback": adapter.get("fallback", "core workflow"),
             }

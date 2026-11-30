@@ -20,13 +20,16 @@ class AdapterResolverTests(unittest.TestCase):
         self.assertFalse(selected[0]["loadable"])
         self.assertTrue(selected[0]["review_required"])
 
-    def test_pinned_third_party_source_is_loadable_only_with_reference(self) -> None:
+    def test_pinned_and_reviewed_third_party_source_is_loadable(self) -> None:
         registry = {
             "adapters": {
                 "reviewed": {
                     "capabilities": ["web"],
                     "third_party": True,
                     "revision": "a" * 40,
+                    "review_date": "2026-11-30",
+                    "local_deviations": "none",
+                    "required_tools": [],
                     "reference": "references/web.md",
                 }
             }
@@ -36,6 +39,43 @@ class AdapterResolverTests(unittest.TestCase):
 
         self.assertTrue(selected[0]["loadable"])
         self.assertFalse(selected[0]["review_required"])
+
+    def test_tag_without_review_provenance_is_not_loadable(self) -> None:
+        registry = {
+            "adapters": {
+                "unreviewed": {
+                    "capabilities": ["web"],
+                    "third_party": True,
+                    "revision": "v1.2.3",
+                    "reference": "references/web.md",
+                }
+            }
+        }
+
+        selected = resolve_adapters(registry, "web", ["unreviewed"])
+
+        self.assertFalse(selected[0]["loadable"])
+        self.assertTrue(selected[0]["review_required"])
+
+    def test_invalid_review_date_is_not_loadable(self) -> None:
+        registry = {
+            "adapters": {
+                "reviewed": {
+                    "capabilities": ["web"],
+                    "third_party": True,
+                    "revision": "a" * 40,
+                    "review_date": "2026-99-30",
+                    "local_deviations": "none",
+                    "required_tools": [],
+                    "reference": "references/web.md",
+                }
+            }
+        }
+
+        selected = resolve_adapters(registry, "web", ["reviewed"])
+
+        self.assertFalse(selected[0]["loadable"])
+        self.assertTrue(selected[0]["review_required"])
 
     def test_unknown_enabled_adapter_fails_closed(self) -> None:
         with self.assertRaisesRegex(ValueError, "unknown adapter"):
