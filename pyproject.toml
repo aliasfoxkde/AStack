@@ -1,0 +1,38 @@
+[project]
+name = "gauntletqa"
+version = "0.1.0"
+description = "A risk-based QA skill and integration framework"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "behave==1.3.3",
+  "coverage==7.18.0",
+  "mypy==2.3.0",
+  "ruff==0.16.2",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["scripts", "tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["scripts"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 70

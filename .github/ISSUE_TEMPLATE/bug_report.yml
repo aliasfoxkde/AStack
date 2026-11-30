@@ -1,0 +1,24 @@
+name: Bug report
+description: Report incorrect QA guidance or adapter behavior.
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+      description: Include the smallest reproducible example.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: GauntletQA revision
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Commands and evidence
+      description: Include tool versions and sanitized output.
+    validations:
+      required: true

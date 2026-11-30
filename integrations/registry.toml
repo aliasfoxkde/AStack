@@ -1,0 +1,100 @@
+version = 1
+
+[adapters.gitforge]
+capabilities = ["ci"]
+trigger = "repository enables integrations.gitforge"
+source = "local contract; .gitforce.yml in consuming repository"
+revision = "project"
+reference = "skills/gauntletqa/references/integrations.md#integration-boundaries"
+third_party = false
+status = "unknown"
+permissions = "submit-and-read-configured-ci-job"
+fallback = "run the same commands in the repository's authorized CI host"
+
+[adapters.aegis]
+capabilities = ["security"]
+trigger = "repository enables integrations.aegis"
+source = "configured Aegis executable/service"
+revision = "project"
+reference = "scripts/aegis_scan.sh"
+third_party = false
+status = "unknown"
+permissions = "read-source-and-write-report"
+fallback = "report scanner unavailable; retain other QA gates"
+
+[adapters.amortyx]
+capabilities = ["model-assisted-analysis"]
+trigger = "repository enables integrations.amortyx"
+source = "configured Amortyx-compatible model endpoint"
+revision = "project"
+reference = "skills/gauntletqa/references/integrations.md#integration-boundaries"
+third_party = false
+status = "unknown"
+permissions = "submit-minimized-task-context"
+fallback = "skip generated suggestions; run deterministic checks"
+
+[adapters.opencodifier]
+capabilities = ["local-decision"]
+trigger = "repository enables integrations.opencodifier"
+source = "configured local decision runtime"
+revision = "project"
+reference = "skills/gauntletqa/references/integrations.md#lazy-loading-contract"
+third_party = false
+status = "unknown"
+permissions = "local-classification-only"
+fallback = "core workflow; abstention means verify or use default"
+
+[adapters.pstack]
+capabilities = ["workflow"]
+trigger = "user selects PStack workflow and supplies reviewed source"
+source = "not configured"
+revision = ""
+reference = ""
+third_party = true
+status = "unknown"
+permissions = "declared-by-reviewed-adapter"
+fallback = "core workflow"
+
+[adapters.tstack]
+capabilities = ["workflow"]
+trigger = "user selects TStack workflow and supplies reviewed source"
+source = "not configured"
+revision = ""
+reference = ""
+third_party = true
+status = "unknown"
+permissions = "declared-by-reviewed-adapter"
+fallback = "core workflow"
+
+[adapters.matt-pocock]
+capabilities = ["workflow"]
+trigger = "user selects a Matt Pocock skill and supplies reviewed source"
+source = "not configured"
+revision = ""
+reference = ""
+third_party = true
+status = "unknown"
+permissions = "declared-by-reviewed-adapter"
+fallback = "core workflow"
+
+[adapters.modern-web-guidance]
+capabilities = ["web"]
+trigger = "changed web API, HTML, CSS, accessibility, browser behavior, or performance"
+source = "https://github.com/GoogleChrome/modern-web-guidance"
+revision = ""
+reference = ""
+third_party = true
+status = "unknown"
+permissions = "fetch-topic-guidance"
+fallback = "current project docs and WCAG/W3C primary references"
+
+[adapters.awesome-design-skills]
+capabilities = ["ui-design"]
+trigger = "user requests a UI design skill and selects a relevant entry"
+source = "https://github.com/bergside/awesome-design-skills"
+revision = ""
+reference = ""
+third_party = true
+status = "unknown"
+permissions = "read-selected-skill"
+fallback = "core accessibility and UI review workflow"

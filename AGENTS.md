@@ -1,0 +1,12 @@
+# GauntletQA contributor instructions
+
+GauntletQA is a portable QA skill and integration framework. Project procedures live in `docs/`; the skill entrypoint is `skills/gauntletqa/SKILL.md`.
+
+- Keep the core workflow usable without network access or optional integrations.
+- Load only the stack and adapter references relevant to the task.
+- Preserve evidence boundaries: plans and configs are not proof of execution; a mock proves only the behavior it exercises.
+- Keep third-party skill intake pinned and reviewed. Never import or update instructions silently.
+- Keep changes atomic and identify an observable completion criterion for each task.
+- For a skill change, run the catalog contract checks and review both a positive trigger and a near-miss description when a target runtime is available.
+- For a website change, preserve semantic HTML, keyboard operation, responsive layout, and WCAG evidence. Automated checks do not prove conformance.
+- Do not commit secrets, generated reports with sensitive data, caches, or downloaded third-party skill contents.
