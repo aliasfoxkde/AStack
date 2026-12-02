@@ -1,6 +1,6 @@
 # GauntletQA
 
-**A risk-based quality gate for AI-assisted software work.** GauntletQA turns a change into atomic tasks, stack-specific strict linting, layered tests, Gherkin acceptance scenarios, mutation analysis, and reviewable quality evidence. Web projects target WCAG 2.2 AAA with both automated and human checks.
+**A risk-based quality gate for AI-assisted software work.** GauntletQA turns a change into atomic tasks, stack-specific strict linting, layered tests, Gherkin acceptance scenarios, mutation analysis, and reviewable quality evidence. Web projects target WCAG 2.2 AAA with automated and human checks.
 
 GauntletQA is a portable agent skill with optional CI and service adapters. It does not require a particular model, router, scanner, or CI host.
 
@@ -19,6 +19,7 @@ GauntletQA is a portable agent skill with optional CI and service adapters. It d
 
 - **Execution First** — a general-purpose operating skill for strategic reasoning, first-principles decisions, deterministic validation, stable direction, and verified execution.
 - **GauntletQA** — a reusable project QA skill with progressive disclosure.
+- Companion skills for documentation structure, measured repository audits, and memory curation; see the [skill catalog](skills/README.md).
 - Strict profiles for TypeScript/JavaScript web, Rust, Python, and Go; unknown stacks are discovered before commands are prescribed.
 - A QA lifecycle covering smoke/sanity, unit, integration, end-to-end, Gherkin, mutation testing, accessibility, and CI evidence.
 - Opt-in integrations for GitForge, Aegis, Amortyx, OpenCodifier, and external skill collections.
