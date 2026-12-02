@@ -22,7 +22,7 @@ Expect a short task list, selected checks, results, and gaps. For substantial ch
 
 ## Add project configuration
 
-Create a `gauntletqa.yaml` in the repository root when the project needs durable profile and gate choices. Start from [Configuration](Configuration), then adapt profiles to the manifests and tools actually present. Configuration selects checks; it does not install tools or authorize external services.
+Create a `gauntletqa.yaml` in the repository root when the project needs durable profile and gate choices. Start from [Configuration](Configuration.md), then adapt profiles to the manifests and tools actually present. Configuration selects checks; it does not install tools or authorize external services.
 
 ## Next steps
 
