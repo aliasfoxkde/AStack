@@ -23,6 +23,13 @@ class SkillCatalogContractTests(unittest.TestCase):
             ),
         )
 
+    def test_frontmatter_skips_invalid_lines_and_keeps_parsing(self) -> None:
+        parsed = parse_frontmatter(
+            "---\nname: sample\ninvalid line\n description: ignored\ndescription: retained\n---\n"
+        )
+
+        self.assertEqual({"name": "sample", "description": "retained"}, parsed)
+
     def test_accepts_loader_readable_skill_and_existing_reference(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             skill_dir = Path(temporary) / "sample"

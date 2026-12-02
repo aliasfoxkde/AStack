@@ -60,6 +60,8 @@ class BenchmarkScorerTests(unittest.TestCase):
     def test_case_loader_rejects_invalid_schema_and_empty_cases(self) -> None:
         invalid_documents = (
             '{"schema_version":2,"cases":[{}]}',
+            '{"schema_version":2,"cases":[{"id":"case","title":"Case",'
+            '"task":"Inspect validation","checks":["runs"]}]}',
             '{"schema_version":1,"cases":[]}',
             '{"schema_version":1,"cases":"not-an-array"}',
             '{"schema_version":1,"cases":[null]}',
