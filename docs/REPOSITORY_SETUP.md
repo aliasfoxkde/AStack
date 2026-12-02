@@ -13,7 +13,7 @@ Verified for `aliasfoxkde/GauntletQA` on 2026-12-02, except where a later CI run
 - Dependabot vulnerability alerts and automated security fixes were enabled through the repository REST API on 2026-12-02. The API accepted both enablement requests; alert enumeration returned zero alerts at the time checked.
 - GitHub Actions quality workflow is configured for Python 3.12 and 3.13, link checking, 99% combined statement/branch coverage, Gherkin scenarios, and mutation testing. Check results for the new candidate commit are required before merge.
 - The equivalent GitForge pipeline contract is in `.gitforce.yml`; no live GitForge run is recorded yet.
-- The active `Safeguards` ruleset is derived from `config/Safeguards.json`. It protects the default, stable, and release branches with deletion/force-push prevention, linear history, PR rules, and required CodeQL analysis. Its required quality-check context must be refreshed to match the new Python matrix once the candidate workflow reports its exact check names.
+- The active `Safeguards` ruleset is derived from `config/Safeguards.json`. It protects the default, stable, and release branches with deletion/force-push prevention, linear history, PR rules, required CodeQL analysis, Python 3.12/3.13 checks, and documentation link checking. These job names were observed on PR #1 and are applied through the repository ruleset API.
 
 ## Deliberate template differences
 
