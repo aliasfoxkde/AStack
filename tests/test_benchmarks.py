@@ -131,6 +131,25 @@ class BenchmarkScorerTests(unittest.TestCase):
         self.assertEqual(report["cases_passed"], 0)
         self.assertEqual(report["evidence_completeness"], 0.5)
 
+    def test_missing_case_rows_and_multiple_answer_counts_are_reported(self) -> None:
+        report = score(
+            {
+                "first": {"checks": ["one", "two"]},
+                "second": {"checks": ["three"]},
+            },
+            {
+                "schema_version": 1,
+                "run_id": "partial",
+                "cases": [
+                    {"id": "first", "checks": {"one": True, "two": False}},
+                ],
+            },
+        )
+
+        self.assertEqual(2, report["checks_answered"])
+        self.assertEqual(3, report["checks_total"])
+        self.assertEqual({"id": "second", "passed": False, "checks": {}}, report["case_results"][1])
+
     def test_duplicate_case_id_is_rejected(self) -> None:
         with TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "cases.json"

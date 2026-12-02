@@ -109,12 +109,14 @@ description:
             (skill_dir / "references" / "rules.md").write_text("# Rules\n", encoding="utf-8")
             (skill_dir / "SKILL.md").write_text(
                 "---\nname: sample\ndescription: Sample skill.\n---\n\n"
-                "[Web](https://example.com) [Anchor](#section) "
-                "[Rules](references/rules.md#start)\n",
+                "[Web](https://example.com) [Missing](references/missing.md) "
+                "[Anchor](#section) [Rules](references/rules.md#start)\n",
                 encoding="utf-8",
             )
 
-            self.assertEqual([], validate_skill(skill_dir))
+            errors = validate_skill(skill_dir)
+            self.assertEqual(1, len(errors))
+            self.assertIn("missing reference references/missing.md", errors[0])
 
     def test_catalog_main_reports_valid_and_invalid_catalogs(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

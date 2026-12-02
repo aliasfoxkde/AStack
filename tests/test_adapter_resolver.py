@@ -44,6 +44,10 @@ class AdapterResolverTests(unittest.TestCase):
             with self.subTest(registry=registry), self.assertRaises(ValueError):
                 resolve_adapters(registry, "web", ["web"])
 
+    def test_empty_adapter_id_is_rejected_before_selection(self) -> None:
+        with self.assertRaisesRegex(ValueError, "adapter IDs must be non-empty"):
+            resolve_adapters({"adapters": {"": {}}}, "web", [""])
+
     def test_non_string_reference_does_not_make_adapter_loadable(self) -> None:
         selected = resolve_adapters(
             {"adapters": {"local": {"capabilities": ["web"], "reference": 1}}},
