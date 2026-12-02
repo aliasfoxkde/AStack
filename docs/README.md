@@ -12,6 +12,7 @@
 - [Repository setup](REPOSITORY_SETUP.md): GitHub protections and CI.
 - [Project structure](PROJECT_STRUCTURE.md) and [conventions](CONVENTIONS.md): contributor orientation.
 - Reference details: [quality metrics](../skills/gauntletqa/references/quality-metrics.md), [strict linting](../skills/gauntletqa/references/strict-linting.md), [mutation testing](../skills/gauntletqa/references/mutation-testing.md), and [WCAG 2.2 AAA](../skills/gauntletqa/references/web-accessibility.md).
+- Current website evidence: [accessibility audit, 2026-12-02](ACCESSIBILITY_AUDIT_2026-12-02.md).
 
 ## More
 

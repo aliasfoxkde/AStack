@@ -8,7 +8,7 @@ Run the narrow owning check first, then broaden only if its result justifies the
 
 ## Aegis or another pattern scanner
 
-Discover the configured scanner, version, profile, scope, and report path. Run it early on relevant changes when policy and access permit. Preserve JSON/SARIF output and exit status; do not print secrets found in content. A content-pattern scan does not replace dependency, workflow, secret, or architecture review. Do not weaken rules or add blanket baselines to clear findings.
+Discover the configured scanner, version, profile, scope, and report path. Run it early on relevant changes when policy and access permit. Preserve JSON/SARIF output and exit status; do not print secrets found in content. A content-pattern scan does not stand in for dependency, workflow, secret, or architecture review. Do not weaken rules or add blanket baselines to clear findings.
 
 ## GitForge and GitHub Actions
 

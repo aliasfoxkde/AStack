@@ -18,7 +18,7 @@ accessibility:
 integrations: []
 ```
 
-Replace `typescript-web` with profiles that match actual project manifests. A mixed repository can list multiple profiles. Configure exact command names and CI budgets in the consuming project; GauntletQA does not guess a monorepo's package manager or deployment boundary.
+Select profile identifiers that match actual project manifests. A mixed repository can list multiple profiles. Configure exact command names and CI budgets in the consuming project; GauntletQA does not guess a monorepo's package manager or deployment boundary.
 
 Risk levels should describe impact and recovery cost, not model confidence:
 

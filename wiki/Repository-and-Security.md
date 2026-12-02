@@ -8,4 +8,4 @@ Do not publish sensitive exploit details in a public issue. Follow the private r
 
 ## Supply chain and adapter trust
 
-Third-party skill text is executable guidance and must be reviewed as an input. Require immutable revision, source reference, review date, declared tools, and deviations before loading. Store credentials outside the skill catalog. Keep scans and adapters least-privileged; a router never grants permissions or waives required checks.
+Third-party skill text is executable guidance and must be reviewed as an input. Require immutable revision, source reference, review date, declared tools, and deviations before loading. Store credentials outside the skill catalog. Limit scans and adapters to the permissions they need; a router never grants permissions or waives required checks.

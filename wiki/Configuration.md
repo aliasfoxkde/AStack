@@ -18,7 +18,7 @@ accessibility:
 integrations: []
 ```
 
-Replace the example profile with the stack detected from manifests, lockfiles, build files and CI. A mixed repository can select multiple profiles. Configure exact commands, CI budgets and paths using the package manager and versions already supported by the project.
+Select the example profile that matches the stack detected from manifests, lockfiles, build files and CI. A mixed repository can select multiple profiles. Configure exact commands, CI budgets and paths using the package manager and versions already supported by the project.
 
 ## Risk levels
 

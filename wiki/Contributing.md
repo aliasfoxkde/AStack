@@ -14,7 +14,7 @@ uv run ruff format --check .
 uv run ruff check .
 uv run mypy scripts tests
 uv run coverage run -m unittest discover -s tests -v
-uv run coverage report --fail-under=70
+uv run coverage report --fail-under=99
 uv run behave
 uv run python scripts/run_benchmarks.py --list
 ```

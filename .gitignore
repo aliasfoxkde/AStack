@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+node_modules/
 dist/
 site/
 .pytest_cache/
@@ -9,3 +10,4 @@ coverage.xml
 reports/private/
 .gauntletqa/
 .playwright-cli/
+mutants/
