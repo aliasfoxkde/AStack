@@ -36,7 +36,7 @@ to Aegis' `pipeline` profile, keeps the report even when findings make the
 scanner return nonzero, and propagates the scanner exit status. On
 2026-12-02, Aegis 0.6.6 scanned the repository with this wrapper. After
 reviewing incidental phrase matches, the final scan reported zero high/medium,
-1,477 low, and 49 informational findings, with exit status 3. The remaining
+1,483 low, and 49 informational findings, with exit status 3. The remaining
 heuristic matches were reviewed and are summarized in the dated audit receipt;
 they are not blanket-suppressed.
 Set

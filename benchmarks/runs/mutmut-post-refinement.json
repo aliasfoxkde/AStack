@@ -1,0 +1,23 @@
+{
+  "run_id": "mutmut-post-refinement-2026-12-02",
+  "commit": "3fac3b6ba62cf3c65898c2ada211a2fdbf0edb76",
+  "tool": "mutmut 3.8.1",
+  "scope": ["scripts/"],
+  "test_count": 46,
+  "mutants": {
+    "killed": 475,
+    "survived": 152,
+    "timed_out": 0,
+    "no_tests": 0,
+    "skipped": 0,
+    "suspicious": 0,
+    "segfault": 0,
+    "total": 627
+  },
+  "mutation_score": 0.7576,
+  "limitations": [
+    "The 152 survivors have not been individually classified; no mutation-score gate is set.",
+    "The run executed locally on Python 3.14.6. GitHub Actions also runs the suite on Python 3.12 and 3.13.",
+    "The test count is the unittest suite; Behave scenarios are also run as a separate CI job."
+  ]
+}
