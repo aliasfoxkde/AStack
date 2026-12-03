@@ -1,0 +1,4 @@
+interface:
+  display_name: "Execution First"
+  short_description: "Make strategic decisions and deliver verified work"
+  default_prompt: "Use $execution-first to reason from first principles, execute the authorized scope, and verify the outcome."
