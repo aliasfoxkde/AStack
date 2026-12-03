@@ -58,12 +58,12 @@ class MarkdownLinkValidatorTests(unittest.TestCase):
     def test_ignores_links_inside_fenced_code_blocks(self) -> None:
         lines = [
             "# Example",
-            "```markdown",
+            "~~~markdown",
             "[Not a real link](missing.md)",
-            "```",
+            "~~~",
             "[Real link](present.md)",
         ]
-        filtered = strip_fenced_code([line.replace("@", bt) for line in lines])
+        filtered = strip_fenced_code(lines)
         self.assertEqual(["# Example", "", "", "", "[Real link](present.md)"], filtered)
 
     def test_supports_titled_and_angle_bracket_destinations(self) -> None:
