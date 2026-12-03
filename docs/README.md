@@ -7,6 +7,8 @@
 - [Configure a repository](CONFIGURATION.md): stack profiles and command selection.
 - [Integrations](INTEGRATIONS.md): opt-in adapters and provenance requirements.
 - [Skill catalog](../skills/README.md): available skills, invocation names, and selection guidance.
+- [GitHub Operating Standard](GITHUB_OPERATING_STANDARD.md): repository conventions, versioning/releases, changelog, and Actions security.
+- [GitHub Best Practices Research](research/GITHUB_BEST_PRACTICES_2026-12-03.md): sources reviewed and decisions derived.
 - [Skill source synthesis](research/SKILL_DESIGN_SOURCES.md): principles extracted from repository documents and verified session receipts.
 - [Capability benchmarks](BENCHMARKS.md): run and score the initial evaluation set.
 - [Repository setup](REPOSITORY_SETUP.md): GitHub protections and CI.
@@ -19,4 +21,5 @@
 - [Installation](INSTALL.md), [project structure](PROJECT_STRUCTURE.md), [conventions](CONVENTIONS.md), and [repository setup](REPOSITORY_SETUP.md).
 - [GauntletQA skill entry point](../skills/gauntletqa/SKILL.md) and its condition-loaded references.
 - [Execution First skill](../skills/execution-first/SKILL.md): strategic reasoning, decision discipline, and execution requirements.
-- [Versioned wiki sources](../wiki/README.md); published through the GitHub Wiki repository.
+- [GitHub skill group](../skills/README.md): repository, release, and Actions workflows.
+- [Versioned wiki sources](../wiki/README.md); published through a separate GitHub Wiki repository.
