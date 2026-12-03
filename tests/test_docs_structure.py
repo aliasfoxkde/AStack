@@ -6,7 +6,18 @@ from pathlib import Path
 
 from scripts.validate_markdown_links import LINK_PATTERN, parse_destination, resolve_local_target
 
-ROOT = Path(__file__).resolve().parents[1]
+
+def find_repository_root() -> Path:
+    """Locate the source tree when tests run from mutmut's copied workspace."""
+    for candidate in Path(__file__).resolve().parents:
+        if (candidate / "docs" / "README.md").is_file() and (
+            candidate / "skills" / "README.md"
+        ).is_file():
+            return candidate
+    raise RuntimeError("could not locate the GauntletQA repository root")
+
+
+ROOT = find_repository_root()
 DOCS = ROOT / "docs"
 DOCS_INDEX = DOCS / "README.md"
 
