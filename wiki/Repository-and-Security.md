@@ -4,7 +4,7 @@ GauntletQA uses protected branches, pull requests, automated quality gates and C
 
 ## Report a vulnerability
 
-Do not publish sensitive exploit details in a public issue. Follow the private reporting instructions in [SECURITY.md](https://github.com/aliasfoxkde/GauntletQA/blob/main/SECURITY.md). Include affected commit/version, impact, reproduction, and a safe mitigation if known.
+Do not publish sensitive exploit details in a public issue. Follow the private reporting instructions in [SECURITY.md](https://github.com/aliasfoxkde/GauntletQA/blob/main/.github/SECURITY.md). Include affected commit/version, impact, reproduction, and a safe mitigation if known.
 
 ## Supply chain and adapter trust
 

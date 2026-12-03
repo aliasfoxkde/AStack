@@ -12,3 +12,5 @@
 - Record material decisions with the choice, rationale, evidence, and condition that would justify revisiting them.
 - Use evidence statuses consistently: `supported` means an observed runnable path; `partial` means a demonstrated but bounded path; `unknown` means not verified; `not supported` means an explicit boundary.
 - Keep web accessibility findings criterion-specific and separate automated results from human review.
+- Keep `.github/CONTRIBUTING.md` and `.github/SECURITY.md` as the single GitHub-discoverable community and security policy files; link to them instead of copying their content.
+- Keep `docs/README.md` as the one documentation map. Link every maintained document from it, group dated evidence under `docs/audits/`, and label historical findings by their observation date.

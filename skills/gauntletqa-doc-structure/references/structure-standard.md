@@ -4,11 +4,15 @@ Use these as decision rules, not a mandatory tree. Repository instructions, lang
 
 ## Root files
 
-Keep the root README as the landing page. Preserve agent instructions, license and any required citation file. Keep manifests, lockfiles, build/lint configuration, CI, and hidden tooling where their ecosystem expects them. Put standalone documentation in `docs/` or the host-specific location only after checking consumers, package metadata, release automation, links, and scripts. GitHub recognizes some community files in `.github/`; use supported locations for CODEOWNERS, issue forms, and PR templates.
+Keep the root README as the landing page. Preserve agent instructions, license and any required citation file. Keep manifests, lockfiles, build/lint configuration, CI, and hidden tooling where their ecosystem expects them. Put standalone documentation in `docs/` or a host-specific location only after checking consumers, package metadata, release automation, links, and scripts.
+
+Treat host-recognized documents as integration points, not ordinary prose placement. For GitHub, `CONTRIBUTING.md` and `SECURITY.md` are supported in the repository root, `.github/`, or `docs/`. GitHub selects `.github/` first, then root, then `docs/` when duplicates exist. Choose one canonical copy; when the repository places these files under `.github/`, update local and published links and remove the old copies. Verify current GitHub behavior from official documentation before making a host-discovery claim. Apply the same check to CODEOWNERS, issue forms, PR templates, and other host-native files rather than guessing their paths.
+
+For GitHub's supported community-file locations and precedence, see [contribution guidelines](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors) and [default community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file). Security policy setup is documented in [Adding a security policy](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/add-security-policy).
 
 ## A useful documentation map
 
-`docs/README.md` is a concise route to authoritative material. Add categories only when there is content for them. Common purposes include:
+`docs/README.md` is the concise route to authoritative material. Inventory every maintained document and give it one clear index route. Avoid repeating the same links under a second “more” list. Add categories only when there is content for them. Common purposes include:
 
 | Purpose | Possible location | Keep distinct from |
 |---|---|---|
@@ -25,6 +29,8 @@ Keep the root README as the landing page. Preserve agent instructions, license a
 | Superseded but valuable records | `archive/` | Unindexed deletion |
 
 These names are suggestions. Preserve meaningful specialized categories such as `handoffs/`, `testing/`, or `benchmarking/`. Do not merge near-duplicate folders before checking references, scripts, CI, and ownership.
+
+Keep dated audit and run evidence separate from current procedure and status pages. Use a directory such as `docs/audits/` when there are multiple dated audits; a historical report's old conclusion must remain visibly tied to its date and evidence scope.
 
 ## Authority and freshness
 

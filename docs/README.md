@@ -1,22 +1,25 @@
 # Documentation map
 
-## Choose a level
+## Use GauntletQA
 
 - [Install and start](INSTALL.md): add the skills and run your first change.
 - [QA procedures](QA_PROCEDURES.md): task lifecycle, test layers, evidence, and recovery.
 - [Configure a repository](CONFIGURATION.md): stack profiles and command selection.
-- [Integrations](INTEGRATIONS.md): opt-in adapters and provenance requirements.
-- [Skill catalog](../skills/README.md): available skills, invocation names, and selection guidance.
-- [Skill source synthesis](research/SKILL_DESIGN_SOURCES.md): principles extracted from repository documents and verified session receipts.
+- [Integrations](INTEGRATIONS.md): opt-in adapters, provenance, and evidence status.
 - [Capability benchmarks](BENCHMARKS.md): run and score the initial evaluation set.
+- [Quality metrics](../skills/gauntletqa/references/quality-metrics.md), [strict linting](../skills/gauntletqa/references/strict-linting.md), [mutation testing](../skills/gauntletqa/references/mutation-testing.md), and [WCAG 2.2 AAA](../skills/gauntletqa/references/web-accessibility.md).
+
+## Contribute and maintain
+
 - [Repository setup](REPOSITORY_SETUP.md): GitHub protections and CI.
-- [Project structure](PROJECT_STRUCTURE.md) and [conventions](CONVENTIONS.md): contributor orientation.
-- Reference details: [quality metrics](../skills/gauntletqa/references/quality-metrics.md), [strict linting](../skills/gauntletqa/references/strict-linting.md), [mutation testing](../skills/gauntletqa/references/mutation-testing.md), and [WCAG 2.2 AAA](../skills/gauntletqa/references/web-accessibility.md).
-- Current website evidence: [accessibility audit, 2026-12-02](ACCESSIBILITY_AUDIT_2026-12-02.md).
+- [Conventions](CONVENTIONS.md) and [project structure](PROJECT_STRUCTURE.md): maintain this repository consistently.
+- [CONTRIBUTING.md](../.github/CONTRIBUTING.md): contribution and review expectations, also surfaced by GitHub.
+- [SECURITY.md](../.github/SECURITY.md): private vulnerability reporting, also surfaced by GitHub.
+- [Skill catalog](../skills/README.md): available skills, triggers, and selection guidance.
+- [Versioned wiki sources](../wiki/README.md): source files published through the GitHub Wiki repository.
 
-## More
+## Evidence and research
 
-- [Installation](INSTALL.md), [project structure](PROJECT_STRUCTURE.md), [conventions](CONVENTIONS.md), and [repository setup](REPOSITORY_SETUP.md).
-- [GauntletQA skill entry point](../skills/gauntletqa/SKILL.md) and its condition-loaded references.
-- [Execution First skill](../skills/execution-first/SKILL.md): strategic reasoning, decision discipline, and execution requirements.
-- [Versioned wiki sources](../wiki/README.md); published through the GitHub Wiki repository.
+- [Baseline repository audit, 2026-12-02](audits/BASELINE_AUDIT_2026-12-02.md): dated findings, decisions, and completion receipts.
+- [Website accessibility audit, 2026-12-02](audits/ACCESSIBILITY_AUDIT_2026-12-02.md): tested states, results, and remaining manual review.
+- [Skill source synthesis](research/SKILL_DESIGN_SOURCES.md): principles extracted from repository documents and verified session receipts.

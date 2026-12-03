@@ -14,4 +14,4 @@ GauntletQA targets WCAG 2.2 AAA for web applications. WCAG defines success crite
 
 Treat accessibility as a user-facing acceptance dimension, not a late score optimization. See the [W3C WCAG 2.2 standard](https://www.w3.org/TR/WCAG22/) and the project [accessibility reference](https://github.com/aliasfoxkde/GauntletQA/blob/main/skills/gauntletqa/references/web-accessibility.md).
 
-The current landing-page checks and manual-review boundaries are recorded in the [2026-12-02 audit](https://github.com/aliasfoxkde/GauntletQA/blob/cb35f6115c0fef4b3b41d9e74e4f4f37561b2410/docs/ACCESSIBILITY_AUDIT_2026-12-02.md).
+The current landing-page checks and manual-review boundaries are recorded in the [2026-12-02 audit](https://github.com/aliasfoxkde/GauntletQA/blob/main/docs/audits/ACCESSIBILITY_AUDIT_2026-12-02.md).
