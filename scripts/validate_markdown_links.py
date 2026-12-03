@@ -55,7 +55,9 @@ def resolve_local_target(markdown_file: Path, destination: str, root: Path) -> P
 
     decoded_path = unquote(parsed.path)
     target = Path(decoded_path)
-    candidate = root / target.relative_to("/") if target.is_absolute() else markdown_file.parent / target
+    candidate = (
+        root / target.relative_to("/") if target.is_absolute() else markdown_file.parent / target
+    )
     candidate = candidate.resolve()
     if candidate.is_dir():
         for index_name in ("README.md", "index.md"):
