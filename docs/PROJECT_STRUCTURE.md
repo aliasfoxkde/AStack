@@ -10,7 +10,8 @@
 | `integrations/` | Opt-in capability registry and portable adapter contracts |
 | `docs/` | User and contributor workflows, configuration, procedures, and examples |
 | `website/` | Static, accessible project landing page |
-| `scripts/` | Deterministic catalog contract checks |
-| `.github/workflows/` | Repository-local checks; platform adapters are documented separately |
+| `scripts/` | Deterministic skill-catalog and Markdown-link contract checks |
+| `tests/` | Unit tests for catalog, link, adapter, and CLI contracts |
+| `.github/workflows/` | Repository-local checks aligned with the active required-status rules |
 
 Each skill is independently installable. The skill entrypoint is the source of truth for its agent workflow; the catalog explains selection, and docs explain operation and integration. Avoid duplicating long procedures across skills or always-loaded instructions. Keep focused reference material beside the skill that owns it.

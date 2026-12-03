@@ -11,5 +11,6 @@ GauntletQA is a portable QA skill and integration framework. Project procedures 
 - When multiple valid approaches are equivalent, choose the simplest complete approach that satisfies the requirements and preserves project invariants.
 - Maintain strategic alignment: local tactical changes must not silently redirect architecture, scope, or established project goals.
 - For a skill change, run the catalog contract checks and review both a positive trigger and a near-miss description when a target runtime is available.
+- For Markdown or documentation changes, run `python scripts/validate_markdown_links.py` and resolve broken local references.
 - For a website change, preserve semantic HTML, keyboard operation, responsive layout, and WCAG evidence. Automated checks do not prove conformance.
 - Do not commit secrets, generated reports with sensitive data, caches, or downloaded third-party skill contents.
