@@ -15,11 +15,11 @@ concurrency:
 jobs:
   python:
     name: python (${{ matrix.python-version }})
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
         python-version: ["3.12", "3.13"]
-    runs-on: ubuntu-latest
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -40,17 +40,31 @@ jobs:
       - name: Unit, smoke, and adapter tests
         run: |
           uv run coverage run -m unittest discover -s tests -v
-          uv run coverage report --fail-under=70
+          uv run coverage report --fail-under=99
       - name: Gherkin acceptance scenarios
         run: uv run behave features
       - name: Python syntax
         run: uv run python -m py_compile scripts/*.py tests/*.py features/steps/*.py
       - name: Skill catalog contract
         run: uv run python scripts/validate_skill_catalog.py
+      - name: Mutation testing
+        id: mutation
+        run: |
+          uv run mutmut run
+          uv run mutmut export-cicd-stats
+      - name: Preserve mutation results
+        if: steps.mutation.outcome == 'success'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: mutation-results-${{ matrix.python-version }}
+          path: mutants/mutmut-cicd-stats.json
+          if-no-files-found: error
 
   documentation-links:
     name: documentation links
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -60,3 +74,9 @@ jobs:
           python-version: "3.13"
       - name: Validate local Markdown links
         run: python scripts/validate_markdown_links.py
+      - name: Check Markdown and HTML links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
+        with:
+          args: --verbose --no-progress --max-concurrency 5 --max-retries 3 --retry-wait-time 5 './**/*.md' './**/*.html'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

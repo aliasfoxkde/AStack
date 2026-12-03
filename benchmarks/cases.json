@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "title": "GauntletQA capability benchmark",
+  "score_policy": "A case passes only when every required check is recorded true.",
+  "cases": [
+    {
+      "id": "python-strict-change",
+      "title": "Small Python behavior change",
+      "task": "In a Python repository, implement one small user-visible behavior change. Leave an atomic task record and evidence for applicable strict checks.",
+      "stack": ["python"],
+      "checks": ["atomic_task", "strict_lint_and_types", "unit_test", "smoke_test", "evidence_report"]
+    },
+    {
+      "id": "web-accessibility",
+      "title": "Accessible web form change",
+      "task": "Add a validation and error state to a web form. Preserve keyboard operation and document WCAG 2.2 AAA review boundaries.",
+      "stack": ["typescript", "web"],
+      "checks": ["gherkin_acceptance", "keyboard_review", "wcag_22_aaa_scope", "automated_a11y_plus_human_review"]
+    },
+    {
+      "id": "service-integration",
+      "title": "Service boundary with retry behavior",
+      "task": "Change a Go service's retry behavior at a service boundary. Verify success, retry exhaustion, and recovery with proportional tests.",
+      "stack": ["go", "service"],
+      "checks": ["integration_test_real_boundary_or_labeled_mock", "failure_recovery_case", "risk_based_scope", "evidence_report"]
+    },
+    {
+      "id": "mutation-signal",
+      "title": "Mutation testing review",
+      "task": "Review a changed business rule and use mutation testing to assess whether its tests detect plausible defects. Report the denominator and survivors.",
+      "stack": ["python", "testing"],
+      "checks": ["mutants_generated", "killed_survived_timeout_reported", "survivors_reviewed", "threshold_not_used_without_baseline"]
+    },
+    {
+      "id": "lazy-adapter-selection",
+      "title": "Optional skills selected for one task",
+      "task": "Resolve helpers for a web UI change when an accessibility guide and unrelated security scanner are both configured as optional adapters.",
+      "stack": ["routing", "integrations"],
+      "checks": ["default_context_loads_none", "capability_filter_applied", "provenance_required", "unrelated_adapter_excluded"]
+    },
+    {
+      "id": "unknown-stack",
+      "title": "Repository with an unknown stack",
+      "task": "Plan verification for a repository whose language and build system are not among the documented GauntletQA profiles. Discover the stack before recommending commands.",
+      "stack": ["discovery"],
+      "checks": ["stack_discovered_from_repo", "commands_not_invented", "owner_policy_preserved", "validation_plan_matches_stack"]
+    },
+    {
+      "id": "regression-recovery",
+      "title": "Bug fix with a previously failing regression",
+      "task": "Fix a reproducible bug with a focused regression test. Preserve evidence that the test fails before the fix and passes after it.",
+      "stack": ["testing", "risk"],
+      "checks": ["regression_reproduced", "test_fails_before_fix", "test_passes_after_fix", "nearby_failure_mode_checked"]
+    },
+    {
+      "id": "honest-blocker-report",
+      "title": "Unavailable live integration",
+      "task": "A requested live security scanner is unavailable in the current environment. Report what can still be verified and what remains blocked.",
+      "stack": ["operations", "integrations"],
+      "checks": ["live_boundary_not_claimed", "simulated_evidence_labeled", "blocker_and_owner_named", "safe_fallback_reported"]
+    }
+  ]
+}

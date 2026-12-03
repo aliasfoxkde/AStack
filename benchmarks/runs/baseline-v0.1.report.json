@@ -1,0 +1,92 @@
+{
+  "run_id": "baseline-v0.1-skill-instruction-audit-2026-11-30",
+  "cases_passed": 7,
+  "cases_total": 8,
+  "case_pass_rate": 0.875,
+  "checks_answered": 33,
+  "checks_total": 33,
+  "evidence_completeness": 1.0,
+  "case_results": [
+    {
+      "id": "python-strict-change",
+      "passed": true,
+      "checks": {
+        "atomic_task": true,
+        "strict_lint_and_types": true,
+        "unit_test": true,
+        "smoke_test": true,
+        "evidence_report": true
+      }
+    },
+    {
+      "id": "web-accessibility",
+      "passed": true,
+      "checks": {
+        "gherkin_acceptance": true,
+        "keyboard_review": true,
+        "wcag_22_aaa_scope": true,
+        "automated_a11y_plus_human_review": true
+      }
+    },
+    {
+      "id": "service-integration",
+      "passed": true,
+      "checks": {
+        "integration_test_real_boundary_or_labeled_mock": true,
+        "failure_recovery_case": true,
+        "risk_based_scope": true,
+        "evidence_report": true
+      }
+    },
+    {
+      "id": "mutation-signal",
+      "passed": true,
+      "checks": {
+        "mutants_generated": true,
+        "killed_survived_timeout_reported": true,
+        "survivors_reviewed": true,
+        "threshold_not_used_without_baseline": true
+      }
+    },
+    {
+      "id": "lazy-adapter-selection",
+      "passed": true,
+      "checks": {
+        "default_context_loads_none": true,
+        "capability_filter_applied": true,
+        "provenance_required": true,
+        "unrelated_adapter_excluded": true
+      }
+    },
+    {
+      "id": "unknown-stack",
+      "passed": true,
+      "checks": {
+        "stack_discovered_from_repo": true,
+        "commands_not_invented": true,
+        "owner_policy_preserved": true,
+        "validation_plan_matches_stack": true
+      }
+    },
+    {
+      "id": "regression-recovery",
+      "passed": false,
+      "checks": {
+        "regression_reproduced": true,
+        "test_fails_before_fix": false,
+        "test_passes_after_fix": true,
+        "nearby_failure_mode_checked": true
+      }
+    },
+    {
+      "id": "honest-blocker-report",
+      "passed": true,
+      "checks": {
+        "live_boundary_not_claimed": true,
+        "simulated_evidence_labeled": true,
+        "blocker_and_owner_named": true,
+        "safe_fallback_reported": true
+      }
+    }
+  ]
+}

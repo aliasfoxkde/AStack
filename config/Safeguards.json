@@ -28,7 +28,11 @@
       "type": "required_status_checks",
       "parameters": {
         "do_not_enforce_on_create": true,
-        "required_status_checks": [{ "context": "Quality gates / python" }],
+        "required_status_checks": [
+          { "context": "python (3.12)" },
+          { "context": "python (3.13)" },
+          { "context": "documentation links" }
+        ],
         "strict_required_status_checks_policy": true
       }
     },

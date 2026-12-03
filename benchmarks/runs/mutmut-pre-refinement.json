@@ -1,0 +1,20 @@
+{
+  "run_id": "mutmut-pre-refinement-2026-12-02",
+  "commit": "cb7ba17de5ea7c1f3a3f89683c4c4fac81163742",
+  "tool": "mutmut 3.8.1",
+  "scope": ["scripts/"],
+  "test_count": 27,
+  "mutants": {
+    "killed": 351,
+    "survived": 237,
+    "timed_out": 0,
+    "no_tests": 0,
+    "total": 588
+  },
+  "mutation_score": 0.5969,
+  "limitations": [
+    "This initial run exposed insufficient boundary assertions; it predates the mutation-driven test additions.",
+    "Survivors include equivalent mutations and diagnostics/text mutations; each category requires review before setting a score gate.",
+    "The local run used Python 3.14.6; CI will exercise the declared Python 3.12 and 3.13 versions."
+  ]
+}

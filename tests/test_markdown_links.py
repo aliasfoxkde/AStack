@@ -1,9 +1,13 @@
 """Tests for the dependency-free Markdown link validator."""
 
+import contextlib
+import io
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
+from scripts import validate_markdown_links as validator
 from scripts.validate_markdown_links import (
     parse_destination,
     strip_fenced_code,
@@ -64,6 +68,10 @@ class MarkdownLinkValidatorTests(unittest.TestCase):
         filtered = strip_fenced_code(lines)
         self.assertEqual(["# Example", "", "", "", "[Real link](present.md)"], filtered)
 
+    def test_fences_require_a_matching_character_and_sufficient_length_to_close(self) -> None:
+        lines = ["```", "~~~", "``", "still fenced", "```", "outside"]
+        self.assertEqual(["", "", "", "", "", "outside"], strip_fenced_code(lines))
+
     def test_supports_titled_and_angle_bracket_destinations(self) -> None:
         self.assertEqual("docs/guide.md", parse_destination('docs/guide.md "A guide"'))
         self.assertEqual(
@@ -76,6 +84,62 @@ class MarkdownLinkValidatorTests(unittest.TestCase):
             self.assertTrue(
                 any("does not exist" in error for error in validate_markdown_links(missing))
             )
+
+    def test_directory_links_accept_index_and_existing_directories(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            docs = root / "docs"
+            empty = root / "empty"
+            docs.mkdir()
+            empty.mkdir()
+            (docs / "index.md").write_text("# Index\n", encoding="utf-8")
+            readme = root / "README.md"
+            readme.write_text("[Docs](docs/)\n[Empty](empty/)\n", encoding="utf-8")
+
+            self.assertEqual([], validate_file(readme, root))
+
+    def test_empty_destination_is_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            readme = root / "README.md"
+            readme.write_text("[empty]( )\n", encoding="utf-8")
+
+            self.assertEqual([], validate_file(readme, root))
+
+    def test_repository_walk_skips_ignored_directories_and_symlinked_markdown(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            ignored = root / "node_modules"
+            ignored.mkdir()
+            (ignored / "generated.md").write_text("[bad](missing.md)\n", encoding="utf-8")
+            (root / "real.md").write_text("# Valid\n", encoding="utf-8")
+            (root / "linked.md").symlink_to(root / "real.md")
+
+            self.assertEqual([], validate_markdown_links(root))
+
+    def test_main_reports_link_errors(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "README.md").write_text("[Missing](missing.md)\n", encoding="utf-8")
+            output = io.StringIO()
+
+            with patch.object(validator, "ROOT", root), contextlib.redirect_stdout(output):
+                result = validator.main()
+
+            self.assertEqual(1, result)
+            self.assertIn("unresolved local link", output.getvalue())
+
+    def test_main_reports_count_of_valid_markdown_files(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "README.md").write_text("# Valid\n", encoding="utf-8")
+            output = io.StringIO()
+
+            with patch.object(validator, "ROOT", root), contextlib.redirect_stdout(output):
+                result = validator.main()
+
+            self.assertEqual(0, result)
+            self.assertIn("1 file(s)", output.getvalue())
 
 
 if __name__ == "__main__":

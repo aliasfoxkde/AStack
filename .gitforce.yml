@@ -24,8 +24,10 @@ jobs:
       - name: unit-and-wrapper-tests
         run: uv run coverage run -m unittest discover -s tests -v
       - name: coverage-threshold
-        run: uv run coverage report --fail-under=70
+        run: uv run coverage report --fail-under=99
       - name: gherkin-acceptance-tests
         run: uv run behave features
       - name: syntax-check
         run: uv run python -m py_compile scripts/*.py tests/*.py features/steps/*.py
+      - name: mutation-tests
+        run: uv run mutmut run && uv run mutmut export-cicd-stats
