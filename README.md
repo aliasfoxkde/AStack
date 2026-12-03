@@ -11,6 +11,8 @@ GauntletQA is a portable agent skill with optional CI and service adapters. It d
 - [QA procedures](docs/QA_PROCEDURES.md)
 - [Project configuration](docs/CONFIGURATION.md)
 - [Integration model](docs/INTEGRATIONS.md)
+- [GitHub Operating Standard](docs/GITHUB_OPERATING_STANDARD.md)
+- [GitHub best-practices research](docs/research/GITHUB_BEST_PRACTICES_2026-12-03.md)
 - [GitHub setup and protections](docs/REPOSITORY_SETUP.md)
 - [Quality metrics](skills/gauntletqa/references/quality-metrics.md)
 - [WCAG 2.2 AAA workflow](skills/gauntletqa/references/web-accessibility.md)
@@ -19,7 +21,7 @@ GauntletQA is a portable agent skill with optional CI and service adapters. It d
 
 - **Execution First** — a general-purpose operating skill for strategic reasoning, first-principles decisions, deterministic validation, stable direction, and verified execution.
 - **GauntletQA** — a reusable project QA skill with progressive disclosure.
-- Companion skills for documentation structure, measured repository audits, and memory curation; see the [skill catalog](skills/README.md).
+- Companion skills for documentation structure, measured repository audits, memory curation, GitHub governance, clean releases, and secure Actions; see the [skill catalog](skills/README.md).
 - Strict profiles for TypeScript/JavaScript web, Rust, Python, and Go; unknown stacks are discovered before commands are prescribed.
 - A QA lifecycle covering smoke/sanity, unit, integration, end-to-end, Gherkin, mutation testing, accessibility, and CI evidence.
 - Opt-in integrations for GitForge, Aegis, Amortyx, OpenCodifier, and external skill collections.
