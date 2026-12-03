@@ -55,17 +55,8 @@ def resolve_local_target(markdown_file: Path, destination: str, root: Path) -> P
 
     decoded_path = unquote(parsed.path)
     target = Path(decoded_path)
-    candidate = (
-        root / target.relative_to("/")
-        if target.is_absolute()
-        else markdown_file.parent / target
-    )
+    candidate = root / target.relative_to("/") if target.is_absolute() else markdown_file.parent / target
     candidate = candidate.resolve()
-    try:
-        candidate.relative_to(root.resolve())
-    except ValueError:
-        return candidate
-
     if candidate.is_dir():
         for index_name in ("README.md", "index.md"):
             index_file = candidate / index_name
@@ -83,7 +74,13 @@ def validate_file(markdown_file: Path, root: Path) -> list[str]:
             if not destination:
                 continue
             target = resolve_local_target(markdown_file, destination, root)
-            if target is not None and not target.is_file():
+            escapes_root = False
+            if target is not None:
+                try:
+                    target.relative_to(root.resolve())
+                except ValueError:
+                    escapes_root = True
+            if target is not None and (escapes_root or not target.exists()):
                 try:
                     display_target = target.relative_to(root).as_posix()
                 except ValueError:

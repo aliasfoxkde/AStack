@@ -30,7 +30,7 @@ class MarkdownLinkValidatorTests(unittest.TestCase):
                 "[Top](#top)\n"
                 "[Web](https://example.com)\n"
                 "[Email](mailto:team@example.com)\n"
-                "![Logo](assets/logo.svg \"Logo\")\n",
+                '![Logo](assets/logo.svg "Logo")\n',
                 encoding="utf-8",
             )
 
@@ -42,9 +42,7 @@ class MarkdownLinkValidatorTests(unittest.TestCase):
             root.mkdir()
             readme = root / "README.md"
             readme.write_text(
-                "# Project\n"
-                "[Missing](docs/not-here.md)\n"
-                "[Outside](../secret.md)\n",
+                "# Project\n[Missing](docs/not-here.md)\n[Outside](../secret.md)\n",
                 encoding="utf-8",
             )
 
@@ -67,13 +65,17 @@ class MarkdownLinkValidatorTests(unittest.TestCase):
         self.assertEqual(["# Example", "", "", "", "[Real link](present.md)"], filtered)
 
     def test_supports_titled_and_angle_bracket_destinations(self) -> None:
-        self.assertEqual("docs/guide.md", parse_destination("docs/guide.md \"A guide\""))
-        self.assertEqual("docs/guide with spaces.md", parse_destination("<docs/guide with spaces.md>"))
+        self.assertEqual("docs/guide.md", parse_destination('docs/guide.md "A guide"'))
+        self.assertEqual(
+            "docs/guide with spaces.md", parse_destination("<docs/guide with spaces.md>")
+        )
 
     def test_reports_missing_repository_root(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             missing = Path(temporary) / "missing"
-            self.assertTrue(any("does not exist" in error for error in validate_markdown_links(missing)))
+            self.assertTrue(
+                any("does not exist" in error for error in validate_markdown_links(missing))
+            )
 
 
 if __name__ == "__main__":
