@@ -15,7 +15,7 @@ Choose the smallest eligible capability set from declared metadata. Keep routing
 4. If a configured decision service is used, provide only minimized task facts and eligible IDs. Require a valid eligible result with evidence/confidence; abstention, timeout, or weak evidence returns to deterministic selection.
 5. Report the selection and reason. Optional routing cannot grant permissions, make external calls, waive quality gates, or treat generated advice as verified behavior.
 
-Use the [integration registry](../../integrations/registry.toml) and [QA integration contract](../qa/references/integrations.md) for capability metadata and adapter boundaries. The [Amortyx routing contract](https://github.com/aliasfoxkde/Amortyx/blob/main/docs/compatibility/INTEGRATIONS.md) informs minimized context and abstention. Amortyx and OpenCodifier remain design references here until their live paths have both success and failure evidence.
+Use the [integration registry](../../integrations/registry.toml) and [QA integration contract](../qa/references/integrations.md) for capability metadata and adapter boundaries. The extracted Amortyx principles are recorded in the [source audit](../../docs/research/SYSTEM_SKILL_AUDIT_2026-12-04.md). Amortyx and OpenCodifier remain design references here until their live paths have both success and failure evidence.
 
 ## Completion
 

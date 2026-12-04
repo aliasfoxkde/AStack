@@ -32,4 +32,4 @@ Use these rules when reviewing a whole repository or planning a rollout. Adapt t
 
 ## Source provenance
 
-This guidance generalizes the repository inventory, canonical documentation, lifecycle, and rollout rules in the [Platform-Architecture hygiene audit](https://github.com/aliasfoxkde/Platform-Architecture/blob/main/docs/handoffs/PLATFORM_WIDE_REPOSITORY_HYGIENE_AUDIT.md) and the repository standards stored beside it. Those sources describe a specific estate; their counts, paths, statuses, and mandatory fleet work do not transfer to a consuming project.
+This guidance generalizes the repository inventory, canonical documentation, lifecycle, and rollout rules in the Platform-Architecture hygiene audit (`docs/handoffs/PLATFORM_WIDE_REPOSITORY_HYGIENE_AUDIT.md`) and the repository standards stored beside it. The source snapshot is not publicly linkable; see the [AStack source audit](../../../docs/research/SYSTEM_SKILL_AUDIT_2026-12-04.md) for revision and scope. Those documents describe a specific estate; their counts, paths, statuses, and mandatory fleet work do not transfer to a consuming project.
