@@ -1,4 +1,4 @@
-"""Score a human-reviewed GauntletQA benchmark run from JSON evidence."""
+"""Score a human-reviewed AStack benchmark run from JSON evidence."""
 
 from __future__ import annotations
 

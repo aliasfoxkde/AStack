@@ -1,6 +1,6 @@
 # Versioned GitHub Wiki source
 
-This directory is the reviewable source for the project's GitHub Wiki. Pages are mirrored to the separate `GauntletQA.wiki.git` repository because GitHub stores wiki content outside the main source repository.
+This directory is the reviewable source for the project's GitHub Wiki. Pages are mirrored to the separate `AStack.wiki.git` repository because GitHub stores wiki content outside the main source repository.
 
 To publish a wiki update:
 

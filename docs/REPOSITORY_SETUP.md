@@ -1,6 +1,6 @@
 # GitHub repository setup
 
-Verified for `aliasfoxkde/GauntletQA` on 2026-12-02, except where a later CI run is explicitly required below.
+Repository identity verified for `aliasfoxkde/AStack` on 2026-12-04. The settings and controls below were last checked on 2026-12-02 unless a later date is stated.
 
 ## Enabled and verified
 

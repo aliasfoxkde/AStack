@@ -18,11 +18,11 @@ Third-party skill content is loadable only after recording an immutable commit S
 | Google Modern Web Guidance | Topic-specific web guidance | Unverified | Pinned revision, retrieval test, update policy |
 | Awesome Design Skills | Task-specific design profile | Unverified | Pinned revision, provenance review, selected-load test |
 
-“Unverified” means a contract or example exists without both a positive live-path run and a relevant failure-path run. Check the [repository status register](https://github.com/aliasfoxkde/GauntletQA/blob/main/docs/INTEGRATIONS.md) for current evidence.
+“Unverified” means a contract or example exists without both a positive live-path run and a relevant failure-path run. Check the [repository status register](https://github.com/aliasfoxkde/AStack/blob/main/docs/INTEGRATIONS.md) for current evidence.
 
 ## Amortyx, OpenCodifier and routers
 
-Amortyx can be configured as a service adapter by the consuming operator; no native plugin is implied. Minimize task context and keep credentials in service configuration. OpenCodifier may classify among explicitly enabled IDs and abstain when confidence/evidence is weak. The adapter resolver and registry live in [`scripts/resolve_adapter.py`](https://github.com/aliasfoxkde/GauntletQA/blob/main/scripts/resolve_adapter.py) and [`integrations/registry.toml`](https://github.com/aliasfoxkde/GauntletQA/blob/main/integrations/registry.toml).
+Amortyx can be configured as a service adapter by the consuming operator; no native plugin is implied. Minimize task context and keep credentials in service configuration. OpenCodifier may classify among explicitly enabled IDs and abstain when confidence/evidence is weak. The adapter resolver and registry live in [`scripts/resolve_adapter.py`](https://github.com/aliasfoxkde/AStack/blob/main/scripts/resolve_adapter.py) and [`integrations/registry.toml`](https://github.com/aliasfoxkde/AStack/blob/main/integrations/registry.toml).
 
 ## GitForge and Aegis
 

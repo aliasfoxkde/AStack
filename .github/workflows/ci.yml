@@ -74,6 +74,26 @@ jobs:
           python-version: "3.13"
       - name: Validate local Markdown links
         run: python scripts/validate_markdown_links.py
+      - name: Resolve published wiki links against the tested revision
+        env:
+          LINK_CHECK_REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+
+          main_prefix = "https://github.com/aliasfoxkde/AStack/blob/main/"
+          revision_prefix = (
+              "https://github.com/aliasfoxkde/AStack/blob/"
+              + os.environ["LINK_CHECK_REVISION"]
+              + "/"
+          )
+          for page in Path("wiki").rglob("*.md"):
+              source = page.read_text(encoding="utf-8")
+              checked = source.replace(main_prefix, revision_prefix)
+              if checked != source:
+                  page.write_text(checked, encoding="utf-8")
+          PY
       - name: Check Markdown and HTML links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
         with:

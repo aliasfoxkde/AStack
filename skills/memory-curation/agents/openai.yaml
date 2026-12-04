@@ -1,0 +1,4 @@
+interface:
+  display_name: "AStack Memory Curation"
+  short_description: "Turn verified session lessons into durable docs"
+  default_prompt: "Use $memory-curation to extract durable, verified project lessons."

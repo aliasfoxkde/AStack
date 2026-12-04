@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pattern Scan"
+  short_description: "Run and triage configured policy scanners"
+  default_prompt: "Use $pattern-scan to run the configured scanner and report evidence-based, redacted findings."

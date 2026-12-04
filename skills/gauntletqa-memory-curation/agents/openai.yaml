@@ -1,4 +1,0 @@
-interface:
-  display_name: "GauntletQA Memory Curation"
-  short_description: "Turn verified session lessons into durable docs"
-  default_prompt: "Use $gauntletqa-memory-curation to extract durable, verified project lessons."

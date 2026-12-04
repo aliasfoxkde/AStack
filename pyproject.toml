@@ -1,5 +1,5 @@
 [project]
-name = "gauntletqa"
+name = "astack"
 version = "0.1.0"
 description = "A risk-based QA skill and integration framework"
 requires-python = ">=3.12"
