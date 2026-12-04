@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Hygiene"
+  short_description: "Audit repository structure and quality controls"
+  default_prompt: "Use $repo-hygiene to audit this repository and fix verified structure and documentation hygiene gaps."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Releases"
+  short_description: "Plan versions, releases, and deployment provenance"
+  default_prompt: "Use $github-releases to prepare a versioned release with traceable evidence."

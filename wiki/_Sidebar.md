@@ -1,8 +1,9 @@
-**GauntletQA**
+**AStack**
 
 - [[Home|Home]]
 - **Start**
   - [[Getting Started|Getting-Started]]
+  - [[Skill Catalog|Skills]]
   - [[Core Workflow|Core-Workflow]]
 - **Operate**
   - [[QA Procedures|QA-Procedures]]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AStack"
+  short_description: "Plan and verify strict project QA"
+  default_prompt: "Use $qa to build a project-specific QA plan and verify it."
