@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Actions"
+  short_description: "Design secure and deterministic GitHub workflows"
+  default_prompt: "Use $github-actions to review or design GitHub Actions workflows."

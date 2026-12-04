@@ -11,6 +11,8 @@ AStack is a portable agent skill with optional CI and service adapters. It does 
 - [QA procedures](docs/QA_PROCEDURES.md)
 - [Project configuration](docs/CONFIGURATION.md)
 - [Integration model](docs/INTEGRATIONS.md)
+- [GitHub operating standard](docs/GITHUB_OPERATING_STANDARD.md)
+- [GitHub best-practices research](docs/research/GITHUB_BEST_PRACTICES_2026-12-03.md)
 - [GitHub setup and protections](docs/REPOSITORY_SETUP.md)
 - [Contributing](.github/CONTRIBUTING.md) · [Security policy](.github/SECURITY.md)
 - [Quality metrics](skills/qa/references/quality-metrics.md)
@@ -20,7 +22,7 @@ AStack is a portable agent skill with optional CI and service adapters. It does 
 
 - **Execution First** — a general-purpose operating skill for strategic reasoning, first-principles decisions, deterministic validation, stable direction, and verified execution.
 - **`$qa`** — a reusable project QA skill with progressive disclosure.
-- Companion skills for repository hygiene, context routing, remote CI, pattern scanning, documentation structure, baseline audits, and memory curation; see the [skill catalog](skills/README.md).
+- Companion skills cover repository hygiene, context routing, remote CI, pattern scanning, GitHub governance/releases/Actions, documentation structure, baseline audits, and memory curation; see the [skill catalog](skills/README.md).
 - Strict profiles for TypeScript/JavaScript web, Rust, Python, and Go; unknown stacks are discovered before commands are prescribed.
 - A QA lifecycle covering smoke/sanity, unit, integration, end-to-end, Gherkin, mutation testing, accessibility, and CI evidence.
 - Opt-in integrations for GitForge, Aegis, Amortyx, OpenCodifier, and external skill collections.

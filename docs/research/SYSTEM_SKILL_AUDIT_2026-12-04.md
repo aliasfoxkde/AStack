@@ -26,6 +26,7 @@ Repository checkouts with unrelated modifications were treated as source snapsho
 - Added `$repo-hygiene` for repository identity/layout/lifecycle/CI review. It routes docs-only work to `$doc-structure` and deep architecture review to the consuming project's architecture skill.
 - Added `$context-routing` for selecting an eligible capability from metadata and loading only that entrypoint. It complements context-window principles by governing capability choice and provenance, rather than general prompt-size management.
 - Added `$remote-ci` as a provider-neutral runner workflow and `$pattern-scan` as a provider-neutral scanner workflow. GitForge, Aegis, and Atheon remain opt-in tools with separate status and evidence requirements.
+- Added `$github-repository`, `$github-releases`, and `$github-actions` from the repository's existing `main` branch additions. They were normalized into the unprefixed skill catalog and retained with their focused governance, release, and workflow references.
 - Did not vendor the local `local-gitforge`, `local-atheon`, or `local-amortyx` skill bodies. Their paths, server names, credentials, and machine configuration are not portable project policy.
 
 ## Limits and follow-up

@@ -12,6 +12,7 @@
 ## Contribute and maintain
 
 - [Repository setup](REPOSITORY_SETUP.md): GitHub protections and CI.
+- [GitHub operating standard](GITHUB_OPERATING_STANDARD.md): repository governance, versioning, release details, and Actions policy.
 - [Conventions](CONVENTIONS.md) and [project structure](PROJECT_STRUCTURE.md): maintain this repository consistently.
 - [CONTRIBUTING.md](../.github/CONTRIBUTING.md): contribution and review expectations, also surfaced by GitHub.
 - [SECURITY.md](../.github/SECURITY.md): private vulnerability reporting, also surfaced by GitHub.
@@ -24,3 +25,4 @@
 - [Website accessibility audit, 2026-12-02](audits/ACCESSIBILITY_AUDIT_2026-12-02.md): tested states, results, and remaining manual review.
 - [Skill source synthesis](research/SKILL_DESIGN_SOURCES.md): principles extracted from repository documents and verified session receipts.
 - [System skill audit, 2026-12-04](research/SYSTEM_SKILL_AUDIT_2026-12-04.md): source evidence, normalization decisions, extracted skills, and audit limits.
+- [GitHub best-practices research, 2026-12-03](research/GITHUB_BEST_PRACTICES_2026-12-03.md): sources and decisions behind the GitHub workflow skills.

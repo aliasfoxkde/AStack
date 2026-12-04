@@ -13,6 +13,9 @@
 | `skills/context-routing/` | Metadata-first optional skill and service selection |
 | `skills/remote-ci/` | Configured remote runner execution and evidence checks |
 | `skills/pattern-scan/` | Configured source-policy scanner runs and triage |
+| `skills/github-repository/` | GitHub community files, collaboration, metadata, and governance |
+| `skills/github-releases/` | Versioning, release notes, tags, and deployment provenance |
+| `skills/github-actions/` | Workflow design, CI/CD, and Actions security |
 | `skills/baseline-audit/`, `skills/doc-structure/`, `skills/memory-curation/` | Focused quality-baseline, documentation, and durable-lesson workflows |
 | `skills/<skill>/agents/` | Optional client-specific skill interface metadata |
 | `skills/qa/references/` | Branch-specific stack, accessibility, metrics, mutation, and integration guidance |

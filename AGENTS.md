@@ -14,4 +14,5 @@ AStack is a portable QA skill and integration framework. Project procedures live
 - For a skill change, run the catalog contract checks and review both a positive trigger and a near-miss description when a target runtime is available.
 - For Markdown or documentation changes, run `python3 scripts/validate_markdown_links.py` and resolve broken local references.
 - For a website change, preserve semantic HTML, keyboard operation, responsive layout, and WCAG evidence. Automated checks do not prove conformance.
+- For GitHub governance, release/version/tag work, or Actions changes, use the matching `github-repository`, `github-releases`, or `github-actions` skill from `skills/README.md` and follow `docs/GITHUB_OPERATING_STANDARD.md`.
 - Do not commit secrets, generated reports with sensitive data, caches, or downloaded third-party skill contents.
