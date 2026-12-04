@@ -1,4 +1,0 @@
-interface:
-  display_name: "GauntletQA Docs"
-  short_description: "Audit and organize repository documentation"
-  default_prompt: "Use $gauntletqa-doc-structure to audit repository documentation and structure."

@@ -1,4 +1,4 @@
-name: gauntletqa-checks
+name: astack-checks
 version: "1"
 trigger_on: [push]
 environment:
