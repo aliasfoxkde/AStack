@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remote CI"
+  short_description: "Run and verify checks on configured runners"
+  default_prompt: "Use $remote-ci to run the repository's authorized checks on its configured remote runner and verify the evidence."

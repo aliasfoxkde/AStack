@@ -1,0 +1,4 @@
+interface:
+  display_name: "AStack Docs"
+  short_description: "Audit and organize repository documentation"
+  default_prompt: "Use $doc-structure to audit repository documentation and structure."

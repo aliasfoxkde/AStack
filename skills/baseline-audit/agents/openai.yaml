@@ -1,0 +1,4 @@
+interface:
+  display_name: "AStack Baseline Audit"
+  short_description: "Plan and improve a measured project baseline"
+  default_prompt: "Use $baseline-audit to audit this project and improve its verified baseline."

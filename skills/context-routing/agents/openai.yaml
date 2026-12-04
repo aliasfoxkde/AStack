@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Routing"
+  short_description: "Load only eligible task capabilities"
+  default_prompt: "Use $context-routing to select the smallest reviewed skill and adapter set for this task."

@@ -8,6 +8,6 @@ site/
 .coverage
 coverage.xml
 reports/private/
-.gauntletqa/
+.astack/
 .playwright-cli/
 mutants/

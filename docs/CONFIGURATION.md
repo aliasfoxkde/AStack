@@ -1,6 +1,6 @@
 # Configuration
 
-`gauntletqa.yaml` is the project-owned selection contract. It identifies stack profiles, gates, risk thresholds, and enabled adapters; it does not install tools or grant permission.
+`astack.yaml` is the project-owned selection contract. It identifies stack profiles, gates, risk thresholds, and enabled adapters; it does not install tools or grant permission.
 
 ```yaml
 version: 1
@@ -18,7 +18,7 @@ accessibility:
 integrations: []
 ```
 
-Select profile identifiers that match actual project manifests. A mixed repository can list multiple profiles. Configure exact command names and CI budgets in the consuming project; GauntletQA does not guess a monorepo's package manager or deployment boundary.
+Select profile identifiers that match actual project manifests. A mixed repository can list multiple profiles. Configure exact command names and CI budgets in the consuming project; AStack does not guess a monorepo's package manager or deployment boundary.
 
 Risk levels should describe impact and recovery cost, not model confidence:
 

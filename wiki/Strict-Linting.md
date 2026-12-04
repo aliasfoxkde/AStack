@@ -18,4 +18,4 @@ The target is the strictest useful set of checks supported by the repository's a
 - **Go:** gofmt/goimports; vet; tests and race checks where supported; pinned golangci-lint; staticcheck and module vulnerability checks where supported.
 - **Other/mixed:** consult official tool docs after identifying the exact runtime and version. Document compatibility before creating a profile.
 
-Do not copy commands for a stack into an unrelated repository, overlap existing formatter ownership, or invent a stack when discovery is incomplete. See the full [strict linting reference](https://github.com/aliasfoxkde/GauntletQA/blob/main/skills/gauntletqa/references/strict-linting.md).
+Do not copy commands for a stack into an unrelated repository, overlap existing formatter ownership, or invent a stack when discovery is incomplete. See the full [strict linting reference](https://github.com/aliasfoxkde/AStack/blob/main/skills/qa/references/strict-linting.md).
