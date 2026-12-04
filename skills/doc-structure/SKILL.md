@@ -1,9 +1,9 @@
 ---
-name: gauntletqa-doc-structure
+name: doc-structure
 description: Audit or improve a repository's documentation system, file placement, navigation, authority, or lifecycle. Use for repository documentation and structure work, not ordinary prose edits or code-only architecture changes.
 ---
 
-# GauntletQA Documentation and Structure
+# AStack Documentation and Structure
 
 Make a repository understandable and maintainable without forcing a one-size-fits-all directory tree. Read [the structure reference](references/structure-standard.md) when deciding where material belongs or whether a new category is justified.
 
@@ -30,5 +30,5 @@ Make a repository understandable and maintainable without forcing a one-size-fit
 
 - Read [the structure standard](references/structure-standard.md) for root policy, documentation categories, authority, lifecycle, and GitHub locations.
 - Read [audit records and validation](references/audit-records.md) for finding, task, and completion schemas.
-- If the requested work is a broad quality-baseline audit and systematic remediation, use [GauntletQA Baseline Audit](../gauntletqa-baseline-audit/SKILL.md).
-- If the requested work turns session lessons into maintained project knowledge, use [GauntletQA Memory Curation](../gauntletqa-memory-curation/SKILL.md).
+- If the requested work is a broad quality-baseline audit and systematic remediation, use [AStack Baseline Audit](../baseline-audit/SKILL.md).
+- If the requested work turns session lessons into maintained project knowledge, use [AStack Memory Curation](../memory-curation/SKILL.md).

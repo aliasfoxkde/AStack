@@ -1,9 +1,9 @@
 ---
-name: gauntletqa
+name: qa
 description: Plan, implement, or review project-specific QA for code changes, including strict stack linting, layered tests, Gherkin, mutation analysis, quality metrics, CI integration, and WCAG 2.2 AAA evaluation for web apps. Use when a user asks to establish or improve a project's QA process; don't trigger for an isolated test question.
 ---
 
-# GauntletQA
+# AStack
 
 Turn a requested change into a small set of independently checkable tasks and a risk-based verification plan. Read only the stack and integration references needed for the repository at hand.
 

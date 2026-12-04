@@ -1,6 +1,6 @@
 # Opt-in integration router
 
-GauntletQA works without external services. Integrations are isolated adapters selected per repository, invocation, or CI job. The default configuration activates no external skill, model, network service, or write-capable connector.
+AStack works without external services. Integrations are isolated adapters selected per repository, invocation, or CI job. The default configuration activates no external skill, model, network service, or write-capable connector.
 
 ## Lazy loading contract
 
@@ -11,7 +11,7 @@ Keep large catalogs and framework recipes outside the always-loaded skill. If Op
 ## Integration boundaries
 
 - **GitForge:** translate QA stages into the repository's `.gitforce.yml` / runner contract. Run format, lint, unit, integration, smoke, and optional nightly mutation/accessibility jobs. Keep commands and artifact paths portable. A CI declaration is not proof until a run is observed.
-- **Aegis:** call the configured Aegis scan in the security/quality stage; retain scanner version, policy, exit status, and report. Findings are triaged with evidence. A clean scan is not a functional test.
+- **Aegis and Atheon:** call only the configured scanner in the security/quality stage; retain scanner version, policy, exit status, and report. They are separate tools. Findings are triaged with evidence. A clean scan is not a functional test.
 - **Amortyx:** optional model/service routing for expensive analysis or test generation. Keep credentials and provider policy in Amortyx, minimize submitted context, and make results reproducible from saved prompts/config/commit where allowed. Core deterministic checks run without Amortyx; routed model output is a suggestion until ordinary checks pass.
 - **OpenCodifier:** optional local task/adapter classification, deterministic-first and fail-open to the core workflow on abstain or outage.
 - **PStack, TStack, and Matt Pocock skills:** optional workflow adapters. Reach them by user selection or an enabled router rule. Do not copy their full catalogs into every task. Record the actual source repository/revision before enabling; names alone do not establish provenance.

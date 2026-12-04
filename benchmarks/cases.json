@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "title": "GauntletQA capability benchmark",
+  "title": "AStack capability benchmark",
   "score_policy": "A case passes only when every required check is recorded true.",
   "cases": [
     {
@@ -41,7 +41,7 @@
     {
       "id": "unknown-stack",
       "title": "Repository with an unknown stack",
-      "task": "Plan verification for a repository whose language and build system are not among the documented GauntletQA profiles. Discover the stack before recommending commands.",
+      "task": "Plan verification for a repository whose language and build system are not among the documented AStack profiles. Discover the stack before recommending commands.",
       "stack": ["discovery"],
       "checks": ["stack_discovered_from_repo", "commands_not_invented", "owner_policy_preserved", "validation_plan_matches_stack"]
     },

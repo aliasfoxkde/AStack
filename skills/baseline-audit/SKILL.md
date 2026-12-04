@@ -1,9 +1,9 @@
 ---
-name: gauntletqa-baseline-audit
-description: Establish and improve a measured quality baseline through repository-wide discovery, phased remediation, and verification. Use when asked for a comprehensive audit, cleanup, or project-quality goal; use GauntletQA for a bounded feature or bug fix.
+name: baseline-audit
+description: Establish and improve a measured quality baseline through repository-wide discovery, phased remediation, and verification. Use when asked for a comprehensive audit, cleanup, or project-quality goal; use `$qa` for a bounded feature or bug fix.
 ---
 
-# GauntletQA Baseline Audit
+# AStack Baseline Audit
 
 Turn a broad “make this repository solid” request into an evidence-backed, finite program of work. Execute the authorized in-scope tasks rather than returning only a plan. Read [goal adaptation](references/goal-adaptation.md) before translating blanket prompt language; read [scorecard guidance](references/baseline-scorecard.md) when setting metrics or interpreting targets.
 
@@ -31,5 +31,5 @@ Turn a broad “make this repository solid” request into an evidence-backed, f
 ## Conditional references
 
 - Read [execution integrations](references/execution-integrations.md) when Aegis, GitForge, GitHub Actions, external scans, or expensive validation are in scope.
-- Use [GauntletQA Documentation and Structure](../gauntletqa-doc-structure/SKILL.md) when the work is specifically documentation organization.
-- Use [GauntletQA Memory Curation](../gauntletqa-memory-curation/SKILL.md) when recurring session lessons should become durable project knowledge.
+- Use [AStack Documentation and Structure](../doc-structure/SKILL.md) when the work is specifically documentation organization.
+- Use [AStack Memory Curation](../memory-curation/SKILL.md) when recurring session lessons should become durable project knowledge.

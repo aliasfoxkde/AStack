@@ -1,13 +1,13 @@
 # Documentation map
 
-## Use GauntletQA
+## Use AStack
 
 - [Install and start](INSTALL.md): add the skills and run your first change.
 - [QA procedures](QA_PROCEDURES.md): task lifecycle, test layers, evidence, and recovery.
 - [Configure a repository](CONFIGURATION.md): stack profiles and command selection.
 - [Integrations](INTEGRATIONS.md): opt-in adapters, provenance, and evidence status.
 - [Capability benchmarks](BENCHMARKS.md): run and score the initial evaluation set.
-- [Quality metrics](../skills/gauntletqa/references/quality-metrics.md), [strict linting](../skills/gauntletqa/references/strict-linting.md), [mutation testing](../skills/gauntletqa/references/mutation-testing.md), and [WCAG 2.2 AAA](../skills/gauntletqa/references/web-accessibility.md).
+- [Quality metrics](../skills/qa/references/quality-metrics.md), [strict linting](../skills/qa/references/strict-linting.md), [mutation testing](../skills/qa/references/mutation-testing.md), and [WCAG 2.2 AAA](../skills/qa/references/web-accessibility.md).
 
 ## Contribute and maintain
 
@@ -23,3 +23,4 @@
 - [Baseline repository audit, 2026-12-02](audits/BASELINE_AUDIT_2026-12-02.md): dated findings, decisions, and completion receipts.
 - [Website accessibility audit, 2026-12-02](audits/ACCESSIBILITY_AUDIT_2026-12-02.md): tested states, results, and remaining manual review.
 - [Skill source synthesis](research/SKILL_DESIGN_SOURCES.md): principles extracted from repository documents and verified session receipts.
+- [System skill audit, 2026-12-04](research/SYSTEM_SKILL_AUDIT_2026-12-04.md): source evidence, normalization decisions, extracted skills, and audit limits.

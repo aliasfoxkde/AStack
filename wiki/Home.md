@@ -1,12 +1,13 @@
-# GauntletQA
+# AStack
 
-**Evidence-backed quality gates for software changes.** GauntletQA helps an agent and its reviewer turn a request into small tasks, select checks for the actual stack and risk, and report what the evidence proves.
+**AStack (Aliasfox Stack)** provides evidence-backed quality gates for software changes. It helps an agent and its reviewer turn a request into small tasks, select checks for the actual stack and risk, and report what the evidence proves.
 
 ## Pick a starting point
 
 | If you want to… | Start here |
 |---|---|
 | Install and run the skill | [[Getting Started|Getting-Started]] |
+| Choose an optional workflow skill | [[Skill Catalog|Skills]] |
 | Plan and verify a code change | [[Core Workflow|Core-Workflow]] |
 | Configure strict checks | [[Configuration|Configuration]] |
 | Connect GitForge, Aegis, Amortyx or skill sources | [[Integrations|Integrations]] |
@@ -20,7 +21,7 @@
 3. **Configure:** stack profiles, gates and opt-in integrations.
 4. **Reference:** metrics, linting, mutation analysis, accessibility, contribution and repository policy.
 
-## What GauntletQA does
+## What AStack does
 
 - Breaks work into bounded tasks with observable acceptance checks.
 - Uses the repository's stack and tools to select strict lint, types, tests and build checks.
@@ -30,8 +31,8 @@
 - Targets WCAG 2.2 AAA for web apps, combining automated checks with human review.
 - Loads optional adapters only when selected, and requires provenance before third-party skill content can load.
 
-GauntletQA does not turn a linter, accessibility score, model route, or benchmark number into proof of overall correctness. The operator reviews the evidence and unresolved risks.
+AStack does not turn a linter, accessibility score, model route, or benchmark number into proof of overall correctness. The operator reviews the evidence and unresolved risks.
 
 ## Project status
 
-This is an open-source project in active development. Check the [integration status register](https://github.com/aliasfoxkde/GauntletQA/blob/main/docs/INTEGRATIONS.md) before relying on any service adapter. Unknown means unverified.
+This is an open-source project in active development. Check the [integration status register](https://github.com/aliasfoxkde/AStack/blob/main/docs/INTEGRATIONS.md) before relying on any service adapter. Unknown means unverified.

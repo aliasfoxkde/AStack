@@ -253,7 +253,7 @@ class BenchmarkScorerTests(unittest.TestCase):
 
     def test_read_json_reports_missing_file(self) -> None:
         with self.assertRaisesRegex(ValueError, "cannot read JSON"):
-            read_json(Path("/missing/gauntletqa-benchmark-input.json"))
+            read_json(Path("/missing/astack-benchmark-input.json"))
 
 
 if __name__ == "__main__":

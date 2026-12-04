@@ -1,6 +1,6 @@
 # Skill Design: Source Synthesis
 
-Reviewed 2026-12-02 to shape the repository documentation, baseline audit, and memory curation skills.
+First reviewed 2026-12-02 to shape the repository documentation, baseline audit, and memory curation skills. Expanded on 2026-12-04 for the AStack rename and extracted stack skills; see [the system skill audit](SYSTEM_SKILL_AUDIT_2026-12-04.md).
 
 ## Evidence reviewed
 
@@ -8,7 +8,7 @@ Reviewed 2026-12-02 to shape the repository documentation, baseline audit, and m
 - **Session history:** the available persistent memory database had no relevant durable repository-hygiene entry. Its indexed path hints led to an Amortyx hill-climb receipt dated 2026-11-24. That receipt verified an operator-facing contract against code, preserved a failing regression test before the wording fix and passing evidence afterward, and stated adjacent behavior that was not changed or claimed. The private worktree/transcript itself is not copied here.
 - **GitForge:** `docs/TESTING_STRATEGY.md` defines test boundaries and exact required gates; it cautions against calling an in-process boundary an end-to-end test and requires timeouts and cleanup for long-running tests.
 - **backend-fixed:** `docs/development/OPERATIONAL_TRAPS.md` consolidates recurring session failures into versioned operational guidance and requires bounded scans and resource checks before costly work.
-- **GauntletQA:** current integration and QA docs distinguish optional adapters, fake-scanner contract tests, and unverified live service paths.
+- **GauntletQA (now AStack):** integration and QA docs distinguish optional adapters, fake-scanner contract tests, and unverified live service paths.
 
 ## Reusable decisions
 

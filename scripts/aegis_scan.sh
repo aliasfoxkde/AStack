@@ -2,7 +2,7 @@
 set -euo pipefail
 
 target="${1:-.}"
-report="${2:-.gauntletqa/aegis-report.json}"
+report="${2:-.astack/aegis-report.json}"
 profile="${AEGIS_CONFIG:-pipeline}"
 report_dir="$(dirname -- "$report")"
 

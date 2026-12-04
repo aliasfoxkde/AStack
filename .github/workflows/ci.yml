@@ -82,9 +82,9 @@ jobs:
           import os
           from pathlib import Path
 
-          main_prefix = "https://github.com/aliasfoxkde/GauntletQA/blob/main/"
+          main_prefix = "https://github.com/aliasfoxkde/AStack/blob/main/"
           revision_prefix = (
-              "https://github.com/aliasfoxkde/GauntletQA/blob/"
+              "https://github.com/aliasfoxkde/AStack/blob/"
               + os.environ["LINK_CHECK_REVISION"]
               + "/"
           )

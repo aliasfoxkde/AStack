@@ -1,9 +1,9 @@
 ---
-name: gauntletqa-memory-curation
+name: memory-curation
 description: Distill verified, reusable lessons from session memory, incident notes, and handoffs into concise project-owned documentation. Use when asked to preserve or reconcile cross-session learning, not for ordinary memory lookup or raw transcript export.
 ---
 
-# GauntletQA Memory Curation
+# AStack Memory Curation
 
 Turn a recurring lesson into a source other maintainers can find and verify. Prefer the repository's documented memory/search route; when unavailable, use a bounded approved local fallback and report the coverage limit. Read [the curation protocol](references/curation-protocol.md) when choosing evidence, destination, and record shape.
 
@@ -27,5 +27,5 @@ Turn a recurring lesson into a source other maintainers can find and verify. Pre
 
 ## Related skills
 
-- Use [GauntletQA Documentation and Structure](../gauntletqa-doc-structure/SKILL.md) to reorganize or audit the destination documentation system.
-- Use [GauntletQA Baseline Audit](../gauntletqa-baseline-audit/SKILL.md) when lessons are part of a broad measured remediation program.
+- Use [AStack Documentation and Structure](../doc-structure/SKILL.md) to reorganize or audit the destination documentation system.
+- Use [AStack Baseline Audit](../baseline-audit/SKILL.md) when lessons are part of a broad measured remediation program.

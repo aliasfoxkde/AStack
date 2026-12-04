@@ -1,4 +1,4 @@
-# GauntletQA capability benchmarks
+# AStack capability benchmarks
 
 The starter suite checks the skill across representative tasks: strict stack checks, web accessibility, service integration, mutation testing, lazy adapter selection, unknown stacks, regression proof, and honest reporting of blocked integrations.
 
@@ -6,9 +6,9 @@ The starter suite checks the skill across representative tasks: strict stack che
 
 ```sh
 uv run python scripts/run_benchmarks.py --list
-cp benchmarks/results.template.json /tmp/gauntletqa-results.json
+cp benchmarks/results.template.json /tmp/astack-results.json
 # Fill run_id and case rows; score each check true, false, or null.
-uv run python scripts/run_benchmarks.py --results /tmp/gauntletqa-results.json
+uv run python scripts/run_benchmarks.py --results /tmp/astack-results.json
 ```
 
 Each check is an observable rubric item. `true` means evidence supports it, `false` means evidence contradicts it, and `null` or a missing check means it was not assessed. A case passes only when every required check is true. The report separates **case pass rate** from **evidence completeness**, so missing evidence cannot look like a pass.

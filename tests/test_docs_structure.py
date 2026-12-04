@@ -14,7 +14,7 @@ def find_repository_root() -> Path:
             candidate / "skills" / "README.md"
         ).is_file():
             return candidate
-    raise RuntimeError("could not locate the GauntletQA repository root")
+    raise RuntimeError("could not locate the AStack repository root")
 
 
 ROOT = find_repository_root()

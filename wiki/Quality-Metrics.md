@@ -17,4 +17,4 @@ Metrics compare a project to its own baseline; no single number proves quality.
 
 Capture a stable baseline before ratcheting. Set thresholds for risk-bearing packages and changed boundaries; state the owner and remediation condition for existing debt. Report raw counts and denominators alongside percentages. Avoid thresholds that reward shrinking tested scope or excluding known weak areas.
 
-See the full [quality metrics reference](https://github.com/aliasfoxkde/GauntletQA/blob/main/skills/gauntletqa/references/quality-metrics.md).
+See the full [quality metrics reference](https://github.com/aliasfoxkde/AStack/blob/main/skills/qa/references/quality-metrics.md).

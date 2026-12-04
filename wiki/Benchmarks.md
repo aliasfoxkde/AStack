@@ -6,12 +6,12 @@ The initial eight-case suite evaluates rubric coverage for strict stack work, ac
 
 ```sh
 uv run python scripts/run_benchmarks.py --list
-cp benchmarks/results.template.json /tmp/gauntletqa-results.json
+cp benchmarks/results.template.json /tmp/astack-results.json
 # Add one result per attempted case; set each check to true, false, or null.
-uv run python scripts/run_benchmarks.py --results /tmp/gauntletqa-results.json
+uv run python scripts/run_benchmarks.py --results /tmp/astack-results.json
 ```
 
-The scorer is deterministic. A case passes only when every check is `true`; missing or `null` checks are incomplete, not successful. The report separates case pass rate and evidence completeness. Keep rubric checks hidden from the evaluated agent. The benchmark implementation is currently under review in [PR #1](https://github.com/aliasfoxkde/GauntletQA/pull/1); after it lands, run the command from the repository root.
+The scorer is deterministic. A case passes only when every check is `true`; missing or `null` checks are incomplete, not successful. The report separates case pass rate and evidence completeness. Keep rubric checks hidden from the evaluated agent. Run the command from the repository root and preserve the input, output, and evaluated commit together.
 
 ## Initial hill-climb baseline
 
@@ -20,7 +20,7 @@ The scorer is deterministic. A case passes only when every check is `true`; miss
 | Baseline v0.1 | 7/8 (87.5%) | 33/33 (100%) | Regression guidance did not explicitly require observing the focused test fail before the fix. |
 | Improved v0.2 | 8/8 (100%) | 33/33 (100%) | Added a reproduce-red-fix-green step and an honest exception for bugs that cannot be reproduced. |
 
-These are **single-reviewer audits of written skill guidance**, not execution scores from an AI agent completing the tasks. There are no isolated repository fixtures yet; the scores only measure whether the skill explicitly covers rubric items. Raw inputs and generated reports are part of [PR #1](https://github.com/aliasfoxkde/GauntletQA/pull/1).
+These are **single-reviewer audits of written skill guidance**, not execution scores from an AI agent completing the tasks. There are no isolated repository fixtures yet; the scores only measure whether the skill explicitly covers rubric items. The current benchmark cases and results template are versioned under `benchmarks/`.
 
 ## Repeatable protocol and limitations
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "GauntletQA"
-  short_description: "Plan and verify strict project QA"
-  default_prompt: "Use $gauntletqa to build a project-specific QA plan and verify it."
