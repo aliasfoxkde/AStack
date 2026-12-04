@@ -1,6 +1,6 @@
 # Configuration
 
-`gauntletqa.yaml` is an optional project-owned selection contract. It identifies stack profiles, gates, risk thresholds, and enabled adapters. It does not install tools, authorize network access, or guarantee a configured service is reachable.
+`astack.yaml` is an optional project-owned selection contract. It identifies stack profiles, gates, risk thresholds, and enabled adapters. It does not install tools, authorize network access, or guarantee a configured service is reachable.
 
 ```yaml
 version: 1

@@ -1,7 +1,7 @@
 # GitHub Best Practices Research
 
-**Research date:** 2026-12-03  
-**Scope:** GitHub repository governance, community files, versioning/releases, changelogs, GitHub Actions, dependency automation, and deployment provenance.  
+**Research date:** 2026-12-03
+**Scope:** GitHub repository governance, community files, versioning/releases, changelogs, GitHub Actions, dependency automation, and deployment provenance.
 **Output:** The three GitHub skills and [GitHub Operating Standard](../GITHUB_OPERATING_STANDARD.md).
 
 ## Executive findings
@@ -92,5 +92,5 @@ All sources below were checked on 2026-12-03 unless noted by their own page meta
 
 - This is a point-in-time synthesis, not an exhaustive audit of every GitHub feature, plan entitlement, repository setting, or third-party action.
 - GitHub features and UI/API behavior change. Check current official docs and the target repository's live settings before implementing controls.
-- The user-specific release naming rule and v1.0.0 maturity gate are explicit GauntletQA conventions and may be adapted only by a user/maintainer decision.
+- The user-specific release naming rule and v1.0.0 maturity gate are AStack conventions, introduced while the project was named GauntletQA before its 2026-12-04 rename; adapt them only through a user/maintainer decision.
 - Search-result excerpts and checked-in YAML are not runtime evidence. Verify exact live behavior through GitHub and provider deployment records.

@@ -28,4 +28,4 @@ For documentation, check links, commands, claims and integration status against 
 - Never claim checks, scans, accessibility conformance or external support that were not observed.
 - Keep changes reviewable, tests deterministic, and reports clear about limitations.
 
-See [CONTRIBUTING.md](https://github.com/aliasfoxkde/GauntletQA/blob/main/CONTRIBUTING.md) for repository-specific details.
+See [CONTRIBUTING.md](https://github.com/aliasfoxkde/AStack/blob/main/.github/CONTRIBUTING.md) for repository-specific details.

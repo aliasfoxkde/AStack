@@ -1,4 +1,0 @@
-interface:
-  display_name: "GauntletQA Baseline Audit"
-  short_description: "Plan and improve a measured project baseline"
-  default_prompt: "Use $gauntletqa-baseline-audit to audit this project and improve its verified baseline."

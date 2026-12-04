@@ -1,8 +1,8 @@
 # GitHub Operating Standard
 
-**Status:** Project convention for repositories using GauntletQA  
-**Reviewed:** 2026-12-03  
-**Canonical skills:** [GitHub Repository](../skills/gauntletqa-github-repository/SKILL.md) · [GitHub Releases](../skills/gauntletqa-github-releases/SKILL.md) · [GitHub Actions](../skills/gauntletqa-github-actions/SKILL.md)
+**Status:** Project convention for repositories using AStack
+**Reviewed:** 2026-12-03
+**Canonical skills:** [GitHub Repository](../skills/github-repository/SKILL.md) · [GitHub Releases](../skills/github-releases/SKILL.md) · [GitHub Actions](../skills/github-actions/SKILL.md)
 
 This document is the concise policy authority. Skills provide execution procedures and references. Adapt optional controls to the target project's actual stack, maintainers, distribution model, plan, and risk.
 
@@ -109,6 +109,6 @@ An Actions change is complete only when static validation passes and the intende
 
 ## 8. Skills
 
-- [Repository standards and community files](../skills/gauntletqa-github-repository/SKILL.md)
-- [Versioning and releases](../skills/gauntletqa-github-releases/SKILL.md)
-- [Secure GitHub Actions](../skills/gauntletqa-github-actions/SKILL.md)
+- [Repository standards and community files](../skills/github-repository/SKILL.md)
+- [Versioning and releases](../skills/github-releases/SKILL.md)
+- [Secure GitHub Actions](../skills/github-actions/SKILL.md)

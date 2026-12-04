@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Repository"
+  short_description: "Set GitHub repository governance and community files"
+  default_prompt: "Use $github-repository to review or configure GitHub repository conventions."
