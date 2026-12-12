@@ -10,6 +10,7 @@
 | `skills/qa/SKILL.md` | Small routing entrypoint for the reusable QA skill |
 | `skills/<focused-skill>/SKILL.md` | Optional repo hygiene, context routing, remote CI, pattern scanning, baseline, docs, and memory workflows |
 | `skills/repo-hygiene/` | Repository identity, layout, lifecycle, and quality-gate audit |
+| `skills/codebase-review/` | Evidence-based code correctness, architecture, simplification, and duplication review |
 | `skills/context-routing/` | Metadata-first optional skill and service selection |
 | `skills/remote-ci/` | Configured remote runner execution and evidence checks |
 | `skills/pattern-scan/` | Configured source-policy scanner runs and triage |

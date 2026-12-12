@@ -25,4 +25,5 @@
 - [Website accessibility audit, 2026-12-02](audits/ACCESSIBILITY_AUDIT_2026-12-02.md): tested states, results, and remaining manual review.
 - [Skill source synthesis](research/SKILL_DESIGN_SOURCES.md): principles extracted from repository documents and verified session receipts.
 - [System skill audit, 2026-12-04](research/SYSTEM_SKILL_AUDIT_2026-12-04.md): source evidence, normalization decisions, extracted skills, and audit limits.
+- [Cross-CLI skill and code quality audit, 2026-12-05](audits/CROSS_CLI_SKILL_AND_CODE_QUALITY_AUDIT_2026-12-05.md): installed-skill coverage, source dispositions, verified findings, and remediation plan.
 - [GitHub best-practices research, 2026-12-03](research/GITHUB_BEST_PRACTICES_2026-12-03.md): sources and decisions behind the GitHub workflow skills.
